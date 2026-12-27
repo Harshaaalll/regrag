@@ -11,6 +11,27 @@ It is also a benchmark: which RAG design answers Indian banking-regulation quest
 
 > **Status: early development (updated 2026-11-04).** Classic and hybrid pipelines are written and have only been smoke-tested on a few questions. A first **retrieval-only** check exists (see below). **No end-to-end benchmark has been run yet**, so the pipeline results tables stay empty on purpose; they will be filled only with measured numbers.
 
+## Web app (first version)
+
+`web/` is a small page that searches 14 RBI Master Directions inside the browser: no server, no AI model, no build step. It shows the best passages with their page and a link to RBI's PDF, or refuses when the match is weak. You can move the refusal cut-off and see what it would get wrong.
+
+```
+python scripts/build_web_data.py    # needs the PDFs in data/raw; writes web/data/ (not committed)
+node web/eval.mjs                   # scores the questions, writes reports/
+node --test web/tests/*.mjs
+python -m http.server 4173 --directory web
+```
+
+This is a keyword (BM25) baseline, not the evidence gate described below. The page and the benchmark import the same `web/search.js`. Results, from [`reports/2026-12-27-bm25-web.json`](reports/2026-12-27-bm25-web.json):
+
+| Check | Result |
+|---|---|
+| Right page in the top 5, all 47 answerable questions | 42 |
+| Good questions wrongly refused, held-back half | 7 of 24 |
+| Unanswerable questions let through, held-back half | 0 of 5 |
+
+Only 5 unanswerable questions are in the held-back half, so treat that as an early signal. All 57 questions together cover 5 of the 14 documents. The questions were written and checked by an LLM, not a human.
+
 ## Why this project
 
 Banking regulation is a hard test for RAG: long documents, chapters and clauses that cross-reference each other, tables, amendments, and answers where a wrong or unsupported reply is costly. Most RAG demos show one pipeline working. RegRAG instead **measures** several designs on the same questions and reports where each one wins and fails.
