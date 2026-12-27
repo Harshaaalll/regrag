@@ -19,3 +19,5 @@ jobs:
           pip install -e ".[dev,faiss]"
       - name: Unit tests (fake models, no downloads, no Ollama)
         run: pytest -q
+      - name: Web search tests
+        run: node --test web/tests/*.mjs
