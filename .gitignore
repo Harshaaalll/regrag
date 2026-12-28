@@ -24,3 +24,5 @@ web/data/*
 
 # Vercel project link
 .vercel/
+.env*.local
+web/.env*

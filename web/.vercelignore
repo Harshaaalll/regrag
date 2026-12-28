@@ -1,3 +1,6 @@
 tests/
 eval.mjs
 data/questions.json
+.env*
+.vercel
+.gitignore

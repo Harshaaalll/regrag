@@ -13,6 +13,8 @@ It is also a benchmark: which RAG design answers Indian banking-regulation quest
 
 ## Web app (first version)
 
+**Live: [regrag-rbi.vercel.app](https://regrag-rbi.vercel.app)**
+
 `web/` is a small page that searches 14 RBI Master Directions inside the browser: no server, no AI model, no build step. It shows the best passages with their page and a link to RBI's PDF, or refuses when the match is weak. You can move the refusal cut-off and see what it would get wrong.
 
 ```
