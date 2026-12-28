@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How it works | RegRAG</title>
-<meta name="description" content="How RegRAG searches RBI rules in the browser, decides when to refuse, and what is still missing.">
+<title>How it works | CiteClause</title>
+<meta name="description" content="How CiteClause searches RBI rules in the browser, decides when to refuse, and what is still missing.">
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
 <body>
 <header class="top">
   <div class="container top-row">
-    <a class="logo" href="./" aria-label="RegRAG home">RegRAG</a>
+    <a class="logo" href="./" aria-label="CiteClause home">CiteClause</a>
     <nav aria-label="Main">
       <a href="./">Ask</a>
       <a href="benchmark.html">Benchmark</a>
@@ -35,8 +35,9 @@
     <ol>
       <li><h3>Cut the rules into passages</h3><p>14 PDFs become 2,630 passages, split at chapters and numbered clauses. Each one remembers its page.</p></li>
       <li><h3>Search by word</h3><p>BM25 ranks passages that share words with your question. Rare words count more.</p></li>
-      <li><h3>Search by meaning</h3><p>A small AI model turns text into numbers, so a question can match a rule that uses other words. It is optional, because it needs a 40 MB download.</p></li>
+      <li><h3>Search by meaning</h3><p>A small AI model turns text into numbers, so a question can match a rule that uses other words. This step and the double-check are optional, because they need a download of about 65 MB.</p></li>
       <li><h3>Join the two lists</h3><p>A passage ranked high by both methods rises to the top.</p></li>
+      <li><h3>Double-check the best five</h3><p>A second small model reads your question and each passage together, and puts the best fit first.</p></li>
       <li><h3>Decide whether to refuse</h3><p>If the best match is under the cut-off, the app says "Not found" instead of guessing.</p></li>
     </ol>
   </section>
@@ -45,7 +46,7 @@
     <h2 id="own-title">What is built here, and what is reused</h2>
     <dl>
       <div><dt>Built here</dt><dd>Passage splitting, the BM25 search, the joining step, the refusal cut-off, the question checks and this site.</dd></div>
-      <div><dt>Reused</dt><dd><a href="https://huggingface.co/BAAI/bge-small-en-v1.5">bge-small</a> for meaning, <a href="https://github.com/huggingface/transformers.js">Transformers.js</a> to run it in the browser, PyMuPDF to read PDFs.</dd></div>
+      <div><dt>Reused</dt><dd><a href="https://huggingface.co/BAAI/bge-small-en-v1.5">bge-small</a> for meaning, <a href="https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2">MiniLM</a> for the double-check, <a href="https://github.com/huggingface/transformers.js">Transformers.js</a> to run them in the browser, PyMuPDF to read PDFs.</dd></div>
       <div><dt>Test questions</dt><dd>Written and checked by AI agents. <a href="benchmark.html">See how far to trust them</a>.</dd></div>
     </dl>
   </section>

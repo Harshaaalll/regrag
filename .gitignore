@@ -19,6 +19,7 @@ harness^2/
 web/data/*
 !web/data/report.json
 !web/data/results.json
+!web/data/checks.json
 
 # local design-tool state
 .hallmark/

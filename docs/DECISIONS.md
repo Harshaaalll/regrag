@@ -2,6 +2,9 @@
 
 ADR-style log. Newest first. The section "Original plan" below is the pre-ROADMAP plan (moved here from docs/PLAN.md on 2026-11-16, unchanged); where it conflicts with the ADRs above it, the ADRs win.
 
+## ADR-012 (2026-12-28) Name and double-check
+Public name: CiteClause (Harshal asked for a new name that helps with recruiters; picked by Claude, only a quick search for conflicts, no trademark check). The repository and Python package stay `regrag`. The browser re-ranker is `ms-marco-MiniLM-L-6-v2`, not the `bge-reranker-base` of ADR-004, because that one is too large for a phone. It re-reads 5 passages.
+
 ## ADR-011 (2026-12-28) Test size and question set
 Harshal's rule: every benchmark uses 1,000+ questions. `questions-v1` has 1,212 (930 answerable, 282 unanswerable). Written by AI agents from sampled passages; quotes checked by code; unanswerable ones checked by a second AI against the full text. This is larger than the 150 in ROADMAP and has no human verification. A third of the questions tunes settings, the rest is scored. The set is frozen: changes make a v2.
 

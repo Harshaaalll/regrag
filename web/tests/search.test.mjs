@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildIndex, chooseCutoff, findCombined, gateStats, search, separation, strength, tokenize } from "../search.js";
+import { buildIndex, chooseCutoff, findCombined, gateStats, recheck, search, separation, strength, tokenize } from "../search.js";
 import { SIZE, similarities, toInt8 } from "../model.mjs";
 
 const chunks = ["a small account has a balance limit", "credit card billing", "small print on a card"].map((text) => ({ text }));
@@ -64,4 +64,11 @@ test("separation is 1 when groups do not overlap and 0.5 when equal", () => {
   const row = (answerable, score) => ({ answerable, score });
   assert.equal(separation([row(true, 2), row(false, 1)]), 1);
   assert.equal(separation([row(true, 1), row(false, 1)]), 0.5);
+});
+
+test("recheck puts the best fitting passage first and adds its score", () => {
+  const found = { hits: [{ id: 1, chunk: "a" }, { id: 2, chunk: "b" }], score: 10 };
+  const checked = recheck(found, [-3, 2], 5);
+  assert.deepEqual(checked.hits.map((h) => h.id), [2, 1]);
+  assert.equal(checked.score, 20);
 });

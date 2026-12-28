@@ -2,6 +2,14 @@
 
 Newest first. One short entry per piece of work, in plain words.
 
+## 2026-12-28: new name, and a double-check before answering
+
+- The app is now called CiteClause, at citeclause.vercel.app. The old link still works. Another project already used the name RegRAG.
+- Smart search now re-reads the best 5 passages with a second small AI model before it decides to answer or refuse.
+- Result on the 809 held-back questions: right passage shown rose from 404 to 442 of 620, wrong refusals fell from 148 to 109 of 620. Trick questions let through fell only a little, from 42 to 38 of 189. The tuning questions had suggested a bigger drop.
+- The benchmark now sends questions to the model one at a time, like the app. Sending them in groups gave slightly different numbers.
+- README rewritten: live link, screenshots and measured results first. Old notes moved to `docs/PIPELINE_NOTES.md`.
+
 ## 2026-12-28: four pages, search by meaning, 1,212 test questions
 
 - The app now has four pages: Ask, Benchmark, Regulations, How it works.

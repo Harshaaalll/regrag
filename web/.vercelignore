@@ -7,3 +7,5 @@ package.json
 package-lock.json
 node_modules
 embed.mjs
+check.mjs
+data/checks.json
