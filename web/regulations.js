@@ -6,8 +6,8 @@ try {
     ...report.docs.map((doc) => {
       const about = results.filter((r) => r.doc === doc.id);
       const test = about.filter((r) => r.split === "test");
-      const found = test.filter((r) => r.combined[1] && r.combined[1] <= 5).length;
-      const sample = test.find((r) => r.combined[1] === 1 && r.combined[0] >= report.methods.combined.cutoff && r.keyword[0] >= report.methods.keyword.cutoff);
+      const found = test.filter((r) => r.checked[1] && r.checked[1] <= 5).length;
+      const sample = test.find((r) => r.checked[1] === 1 && r.checked[0] >= report.methods.checked.cutoff && r.keyword[0] >= report.methods.keyword.cutoff);
       const item = el("li", "doc");
       const title = el("h2", "", doc.title);
       const facts = el("p", "small", `${doc.pages} pages, ${doc.chunks} passages, ${dated(doc)}`);

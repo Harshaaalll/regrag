@@ -1,13 +1,13 @@
 import { gateStats } from "./search.js";
 import { $, askLink, choices, el, fail, load } from "./ui.js";
 
-const METHODS = [["combined", "Keyword and meaning"], ["keyword", "Keyword only"]];
+const METHODS = [["checked", "Smart search"], ["combined", "Without the double-check"], ["keyword", "Keyword only"]];
 const BINS = 40;
 const STEP = 12; // questions added per "show more"
 const FILTERS = [["wrong", "Got wrong"], ["right", "Got right"], ["trick", "Trick questions"], ["all", "All"]];
 
 let report, results, cutoff;
-let method = "combined";
+let method = "checked";
 let filter = "wrong";
 let shown = STEP;
 
@@ -16,13 +16,13 @@ const scored = (rows) => rows.map((r) => ({ answerable: r.kind === "answerable",
 const percent = (n, of) => `${Math.round((100 * n) / of)}%`;
 
 function renderCompare() {
-  const { keyword, combined } = report.methods;
+  const { keyword, combined, checked } = report.methods;
   const line = (label, value, of) => {
     const row = el("tr");
     const head = el("th", "", label);
     head.scope = "row";
     row.append(head);
-    for (const m of [keyword, combined]) {
+    for (const m of [keyword, combined, checked]) {
       const cell = el("td");
       cell.append(el("strong", "", percent(value(m), of)), el("span", "small", `${value(m)} of ${of}`));
       row.append(cell);
@@ -105,7 +105,7 @@ function renderQuestions() {
   );
   const name = METHODS.find(([m]) => m === method)[1].toLowerCase();
   $("shown").textContent = rows.length
-    ? `Showing ${Math.min(shown, rows.length)} of ${rows.length}, scored with ${name}. Tap one to try it${method === "combined" ? ", with search by meaning switched on to get the same result" : ""}.`
+    ? `Showing ${Math.min(shown, rows.length)} of ${rows.length}, scored with ${name}. Tap one to try it${method === "checked" ? ", with Smart search switched on to get the same result" : ""}.`
     : "No question matches. Clear the box or pick another filter.";
   $("more").hidden = rows.length <= shown;
   choices($("filters"), FILTERS, filter, (value) => {
@@ -127,8 +127,6 @@ function setMethod(value) {
 
 try {
   [report, results] = await Promise.all([load("data/report.json"), load("data/results.json")]);
-  const fooled = (m) => `${report.methods[m].letThrough.missing_term.answered} of ${report.methods[m].letThrough.missing_term.of}`;
-  $("catch").textContent = `The catch: on trick topics the rules never mention, meaning search is fooled more often, ${fooled("combined")} against ${fooled("keyword")}.`;
   $("title").textContent = `Tested on ${report.counts.questions.toLocaleString("en-IN")} questions`;
   renderCompare();
   setMethod(method);

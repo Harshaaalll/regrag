@@ -1,5 +1,5 @@
-import { SIZE, loadModel } from "./model.mjs";
-import { buildIndex, findByKeyword, findCombined, tokenize, wordWeight } from "./search.js";
+import { SIZE, loadChecker, loadModel } from "./model.mjs";
+import { buildIndex, findByKeyword, findCombined, recheck, tokenize, wordWeight } from "./search.js";
 import { $, dated, el, fail, load } from "./ui.js";
 
 const EXAMPLES = {
@@ -10,8 +10,8 @@ const SHOWN = 5; // passages per result, the same depth the benchmark scores
 const TRANSFORMERS = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
 const REMEMBER = "regrag-meaning";
 
-let index, docs, report, vectors, model;
-let smart = false; // true once the meaning model is ready and switched on
+let index, docs, report, vectors, model, check;
+let smart = false; // true once both models are ready and switched on
 let turn = 0; // the newest question; an older one that finishes late is ignored
 
 const pagesText = (c) => (c.pageEnd > c.page ? `Pages ${c.page} to ${c.pageEnd}` : `Page ${c.page}`);
@@ -106,25 +106,40 @@ async function ask(query, { push = true } = {}) {
   document.querySelectorAll("[data-q]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.q === query)));
   if (push) history.pushState(null, "", `?q=${encodeURIComponent(query)}`);
   if (!smart) return render(query, findByKeyword(index, query, SHOWN), "keyword");
-  const [vector] = await model.queries([query]);
-  if (mine === turn && smart) render(query, findCombined(index, vectors, query, vector, report.weight, SHOWN), "combined");
+  $("verdict").textContent = "Checking the passages";
+  $("reason").textContent = "Reading the best matches again to see if they fit your question.";
+  $("result").setAttribute("aria-busy", "true");
+  await new Promise((done) => setTimeout(done, 30)); // let the message appear before the model keeps the page busy
+  try {
+    const [vector] = await model.queries([query]);
+    const found = findCombined(index, vectors, query, vector, report.weight, SHOWN);
+    const fits = await check(query, found.hits.map((h) => h.chunk.text));
+    if (mine === turn) render(query, recheck(found, fits, report.checkWeight), "checked");
+  } catch (error) {
+    console.error(error);
+    if (mine === turn) render(query, findByKeyword(index, query, SHOWN), "keyword");
+  } finally {
+    if (mine === turn) $("result").removeAttribute("aria-busy");
+  }
 }
 
 const megabytes = (bytes) => `${Math.round(bytes / 1e6)} MB`;
-const NOTE_OFF = "Finds rules that use other words. Needs a one-time download of about 40 MB.";
-const NOTE_ON = "On. It runs on your device, and wrongly refuses fewer good questions.";
+const NOTE_OFF = "Two small AI models search by meaning, then double-check the match. One-time download of about 65 MB.";
+const NOTE_ON = "On. Both models run on your device, so each answer takes a moment.";
 
-async function loadMeaning() {
+async function loadModels() {
   const sizes = new Map();
   const [made, bytes, transformers] = await Promise.all([load("data/vectors.json"), load("data/vectors.bin", "arrayBuffer"), import(TRANSFORMERS)]);
   if (made.corpusVersion !== report.corpusVersion || made.size !== SIZE) throw new Error("The vectors were made from a different copy of the documents");
-  model = await loadModel(transformers, (p) => {
+  const progress = (p) => {
     if (p.status !== "progress" || !p.total) return;
-    sizes.set(p.file, [p.loaded, p.total]);
+    sizes.set(`${p.name}/${p.file}`, [p.loaded, p.total]);
     const [loaded, total] = [...sizes.values()].reduce((a, b) => [a[0] + b[0], a[1] + b[1]], [0, 0]);
-    $("smart-note").textContent = `Downloading the model: ${megabytes(loaded)} of ${megabytes(total)}`;
-  });
-  await model.queries(["warm up"]);
+    $("smart-note").textContent = `Downloading: ${megabytes(loaded)} of ${megabytes(total)}`;
+  };
+  // One after the other keeps memory low on phones.
+  model = await loadModel(transformers, progress);
+  check = await loadChecker(transformers, progress);
   vectors = new Int8Array(bytes);
 }
 
@@ -132,14 +147,14 @@ async function setSmart(on) {
   localStorage.setItem(REMEMBER, on ? "on" : "off");
   if (on && !vectors) {
     $("smart").disabled = true;
-    $("smart-note").textContent = "Downloading the model. Keyword search still works.";
+    $("smart-note").textContent = "Downloading. Keyword search still works.";
     try {
-      await loadMeaning();
+      await loadModels();
     } catch (error) {
       console.error(error);
       localStorage.setItem(REMEMBER, "off");
       $("smart").checked = false;
-      $("smart-note").textContent = "The model did not load, so this is keyword search only. Turn it on to try again.";
+      $("smart-note").textContent = "The models did not load, so this is keyword search only. Turn it on to try again.";
       return;
     } finally {
       $("smart").disabled = false;

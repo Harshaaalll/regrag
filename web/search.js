@@ -87,6 +87,14 @@ export function findCombined(index, vectors, query, queryVector, weight, k = 5) 
   return { hits, base, meaning, score: base + weight * meaning };
 }
 
+/** Reorder the found passages by how well the checker says they fit, and add its best score to the refusal score. */
+export function recheck(found, fits, weight) {
+  const hits = found.hits
+    .map((hit, i) => ({ ...hit, fit: fits[i] }))
+    .sort((a, b) => b.fit - a.fit || a.id - b.id);
+  return { ...found, hits, score: found.score + weight * hits[0].fit };
+}
+
 /** What each cut-off would do to a list of { answerable, score }. */
 export function gateStats(rows, cutoff) {
   const answerable = rows.filter((r) => r.answerable);

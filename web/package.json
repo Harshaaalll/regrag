@@ -3,6 +3,7 @@
   "type": "module",
   "scripts": {
     "embed": "node embed.mjs",
+    "check": "node check.mjs",
     "eval": "node eval.mjs",
     "test": "node --test tests/*.mjs"
   },

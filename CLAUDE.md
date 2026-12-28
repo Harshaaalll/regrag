@@ -3,7 +3,7 @@
 Local, evidence-gated RAG benchmark over RBI Master Directions. Portfolio project for Harshal Bhambhani (BITS Pilani 2026 grad, AI roles in India). Read `docs/PLAN.md` (decisions, milestones) and `README.md` (public status) before starting work.
 
 ## Hard rules
-- **Git (changed by Harshal 2026-12-28):** Claude may run commands, including commits and pushes to a feature branch. Commit messages are short and simple, with no `Co-Authored-By` or other AI attribution. Ask before pushing to or merging into `main`, and before making anything live.
+- **Git (changed by Harshal 2026-12-28):** Claude may run commands, including commits and pushes to a feature branch. Commit messages are short and simple, with no `Co-Authored-By` or other AI attribution. Merge own pull requests once all checks pass, without asking (Harshal, 2026-12-28); never push straight to `main`. The live app may be updated after each tested iteration.
 - **Do not bypass RBI's bot protection.** rbi.org.in / rbidocs block scripted downloads (F5 challenge). Harshal saves PDFs by hand into `data/raw/`. Do not spoof browsers or automate around the block.
 - **Never invent results.** README results tables stay `-` until a number is actually measured. No made-up metrics, benchmarks or claims about STAIR/OKF; read the original sources first.
 - **Do not touch Claude's own chat history/config files** (`~/.claude/projects/...`).
@@ -32,6 +32,7 @@ Local, evidence-gated RAG benchmark over RBI Master Directions. Portfolio projec
 ## Working style with Harshal
 - He follows along on his phone (T3 app): keep every reply short and simple, show the UI (screenshot) after each iteration, and end with the best next steps as multiple-choice questions.
 - Use the role agents in `.claude/agents/` to debate a plan before building (CEO, product manager, architect) and to check it after (QA, designer). Add a plain-words entry to `CHANGELOG.md` per piece of work.
+- Main goal of the app: attract recruiters and help resume shortlisting. Benchmarks use 1,000+ questions.
 - RegRAG is its own project and repo; keep it separate from the voice agent audit project.
 - Explain in short, very simple language.
 - Ask questions and confirmations as multiple-choice with a custom-answer option (AskUserQuestion).

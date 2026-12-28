@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Benchmark: 1,212 questions | RegRAG</title>
-<meta name="description" content="How often RegRAG finds the right RBI passage, wrongly refuses, or gets fooled, measured on 1,212 questions.">
+<title>Benchmark: 1,212 questions | CiteClause</title>
+<meta name="description" content="How often CiteClause finds the right RBI passage, wrongly refuses, or gets fooled, measured on 1,212 questions.">
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
 <body>
 <header class="top">
   <div class="container top-row">
-    <a class="logo" href="./" aria-label="RegRAG home">RegRAG</a>
+    <a class="logo" href="./" aria-label="CiteClause home">CiteClause</a>
     <nav aria-label="Main">
       <a href="./">Ask</a>
       <a href="benchmark.html" aria-current="page">Benchmark</a>
@@ -34,12 +34,11 @@
   </section>
 
   <section class="compare" aria-labelledby="compare-title" data-ready hidden>
-    <h2 id="compare-title">Adding meaning cuts wrong refusals</h2>
+    <h2 id="compare-title">Each step, measured</h2>
     <table>
-      <thead><tr><th scope="col">On the questions held back for scoring</th><th scope="col">Keyword</th><th scope="col">Keyword and meaning</th></tr></thead>
+      <thead><tr><th scope="col">On the questions held back for scoring</th><th scope="col">Keyword</th><th scope="col">+&nbsp;Meaning</th><th scope="col">+&nbsp;Double-check</th></tr></thead>
       <tbody id="compare"></tbody>
     </table>
-    <p id="catch"></p>
   </section>
 
   <section class="gate" aria-labelledby="gate-title" data-ready hidden>

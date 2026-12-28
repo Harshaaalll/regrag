@@ -26,3 +26,20 @@ export function similarities(vectors, query) {
   }
   return out;
 }
+
+export const CHECKER = "Xenova/ms-marco-MiniLM-L-6-v2";
+export const CHECKED = 5; // passages re-read per question
+
+/** A cross-encoder reads the question and a passage together and scores how well they fit. Slower than comparing
+ *  vectors, so it only sees the best few passages. */
+export async function loadChecker(transformers, onProgress) {
+  const options = { dtype: DTYPE, progress_callback: onProgress };
+  const [tokenizer, model] = await Promise.all([
+    transformers.AutoTokenizer.from_pretrained(CHECKER, options),
+    transformers.AutoModelForSequenceClassification.from_pretrained(CHECKER, options),
+  ]);
+  return async (query, passages) => {
+    const input = tokenizer(passages.map(() => query), { text_pair: passages, padding: true, truncation: true, max_length: 512 });
+    return Array.from((await model(input)).logits.data, Number);
+  };
+}
