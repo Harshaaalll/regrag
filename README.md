@@ -6,11 +6,12 @@
 
 [![tests](https://github.com/Harshaaalll/regrag/actions/workflows/test.yml/badge.svg)](https://github.com/Harshaaalll/regrag/actions/workflows/test.yml)
 
-<img src="docs/images/ask.png" width="300" alt="A question answered with passages from the RBI Know Your Customer directions"> <img src="docs/images/benchmark.png" width="300" alt="The benchmark page comparing keyword search with keyword and meaning search">
+<img src="docs/images/ask.png" width="300" alt="A short written answer about credit card overlimit fees, with its quote and page"> <img src="docs/images/benchmark.png" width="300" alt="Benchmark: 1 of 189 trick questions got a written answer, 53 of 58 answers judged right">
 
-Most "chat with a PDF" tools answer even when the document does not. In banking rules, a confident wrong answer is costly. CiteClause searches 14 Reserve Bank of India regulations (1,466 pages), shows the page behind every result, and refuses when the match is weak. It then shows you how often that refusal is wrong.
+Most "chat with a PDF" tools answer even when the document does not. In banking rules, a confident wrong answer is costly. CiteClause searches 14 Reserve Bank of India regulations (1,466 pages), shows the page behind every result, and refuses when the match is weak. An AI can then write a short answer, which is shown only if its quotes are really in the rules.
 
-- **No server.** Search and two small AI models run inside the browser.
+- **Written answers that must prove themselves.** Gemini has to quote the rule. Code checks each quote word for word, and one bad quote hides the whole answer.
+- **Search runs in the browser,** with two small AI models and no search server.
 - **Measured on 1,212 questions,** including 282 trick questions the rules do not answer.
 - **The benchmark runs the same code as the app,** so the scores describe what you use.
 
@@ -26,6 +27,16 @@ On the 809 questions held back from tuning ([full report](reports/2026-12-28-web
 | Trick questions let through (lower is better) | 44 of 189 | 42 of 189 | **38 of 189** |
 
 Trick questions are still the weak spot: about 1 in 5 gets through. Most of those ask for a detail that is missing from a topic the rules do cover.
+
+**Written answers** ([full report](reports/2026-12-28-written-answers.json)), after search with the double-check:
+
+| Check | Result |
+|---|---|
+| Trick questions that still got a written answer (lower is better) | **1 of 189** (search let 38 through, the AI turned away 37) |
+| Written answers judged right | **53 of 58** (3 partly right, 2 wrong) |
+| Answers hidden because the proof failed the check | 4 of 62 |
+
+The last two rows are a random sample of 62 of the 511 good questions that search let through, kept small by the free AI limit. An AI judge read them, not a person.
 
 How far to trust it: AI agents wrote the questions from the passages, and no human has verified them. Code confirmed each answer's quote is in its passage. A second AI check removed 31 doubtful trick questions. Settings were chosen on the other third of the questions. More in the [data card](evals/data/DATA_CARD.md).
 
@@ -43,14 +54,21 @@ flowchart LR
   J --> R[Double-check the best 5<br/>MiniLM, in browser]
   R --> G{Strong enough<br/>match?}
   G -->|yes| A[Passages with page links]
+  A -->|if asked| W[Gemini writes<br/>and quotes]
+  W --> V{Quotes really<br/>in the rules?}
+  V -->|yes| S[Short cited answer]
+  V -->|no| H[Answer hidden]
   G -->|no| N[Not found]
 ```
+
+**Built with:** RAG, hybrid search (BM25 + embeddings), cross-encoder re-ranking, structured LLM output, grounding checks, an evaluation set, JavaScript, Python, Vercel functions, GitHub Actions.
 
 ## What is here
 
 | Part | Where | State |
 |---|---|---|
 | Browser app and search | [`web/`](web) | live and scored |
+| Written answers | [`web/answer.mjs`](web/answer.mjs), [`web/api/`](web/api) | live, scored on a sample |
 | Question set and data card | [`evals/data/`](evals/data) | 1,212 questions, AI-checked |
 | Python pipelines: classic, hybrid, agentic, and a gate that checks each claim | [`src/regrag/`](src/regrag) | written and unit-tested, no end-to-end scores yet ([notes](docs/PIPELINE_NOTES.md)) |
 | Decisions and why | [`docs/DECISIONS.md`](docs/DECISIONS.md) | kept up to date |
@@ -68,8 +86,9 @@ cd web && npm install
 npm run embed                       # passages to vectors, a few minutes on a CPU
 npm run check                       # double-checks every question, about 15 minutes on a CPU
 npm run eval                        # scores the questions, writes reports/
+npm run answers                     # optional: written answers, needs GEMINI_API_KEY
 npm test
-python -m http.server 4173
+npm start                           # http://127.0.0.1:4173
 ```
 
 ## Disclaimer

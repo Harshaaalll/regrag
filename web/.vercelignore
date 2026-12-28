@@ -9,3 +9,6 @@ node_modules
 embed.mjs
 check.mjs
 data/checks.json
+answers.mjs
+serve.mjs
+review.mjs

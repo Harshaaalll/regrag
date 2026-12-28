@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human check | CiteClause</title>
+<meta name="description" content="A person checks 100 benchmark questions by hand.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="review.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="container top-row">
+    <a class="logo" href="./" aria-label="CiteClause home">CiteClause</a>
+    <nav aria-label="Main">
+      <a href="./">Ask</a>
+      <a href="benchmark.html">Benchmark</a>
+      <a href="regulations.html">Regulations</a>
+      <a href="how.html">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<section class="intro">
+    <h1 id="title">Human check</h1>
+    <p class="lead">Does the passage answer the question? Judge only what you see here.</p>
+  </section>
+
+  <section class="check" aria-label="Question to check">
+    <div id="failed" class="notice" role="alert" hidden></div>
+    <div class="check" id="card" hidden>
+      <p class="small" id="progress" aria-live="polite"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <div><p class="small" id="where"></p><p class="text" id="passage"></p></div>
+      <div class="verdicts" role="group" aria-label="Your verdict">
+        <button class="btn" type="button" data-verdict="y">Yes</button>
+        <button class="btn" type="button" data-verdict="n">No</button>
+        <button class="btn" type="button" data-verdict="u">Not sure</button>
+      </div>
+      <button class="link" type="button" id="back">Go back one</button>
+    </div>
+    <div class="check" id="done" hidden>
+      <h2>All 100 checked</h2>
+      <p>Copy this result and paste it in the chat.</p>
+      <label class="visually-hidden" for="sent">Your result</label>
+      <textarea id="sent" readonly></textarea>
+      <button class="btn btn--primary" type="button" id="copy">Copy result</button>
+      <button class="link" type="button" id="reopen">Go back one</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Not legal, compliance or financial advice. Not affiliated with the Reserve Bank of India. Check the current text on <a href="https://www.rbi.org.in">rbi.org.in</a>.</p>
+    <p>Built by <a href="https://harshaaalll.github.io/">Harshal Bhambhani</a>. <a href="https://github.com/Harshaaalll/regrag">See the code</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -61,6 +61,20 @@ function renderBars() {
   $("cutoff").max = high;
 }
 
+/** Scores of the AI-written answers. The page works without them. */
+function renderWritten({ corpusVersion, model, summary }) {
+  if (corpusVersion !== report.corpusVersion) return;
+  const { trick, answerable } = summary;
+  const { right = 0, partly = 0, wrong = 0 } = answerable.judged;
+  $("written-trick").textContent = `${trick.answered || 0} of ${trick.total}`;
+  $("written-right").textContent = `${right} of ${right + partly + wrong}`;
+  $("written-note").textContent =
+    `Search with the double-check stopped all but ${trick.reached} trick questions, and the AI was asked every one of those. ` +
+    `It was also asked a random ${answerable.asked} of the ${answerable.passed} good questions that got through, and ${(answerable.withheld || 0) + (answerable.no_answer || 0)} answers were hidden or not found. ` +
+    `A separate AI judged the rest against the passages: ${partly} partly right, ${wrong} wrong. Small sample, because the free key has a daily limit. Model: ${model}.`;
+  $("written").hidden = false;
+}
+
 function renderGate() {
   const [low, high] = report.methods[method].scale;
   const s = gateStats(scored(held()), cutoff);
@@ -130,6 +144,7 @@ try {
   $("title").textContent = `Tested on ${report.counts.questions.toLocaleString("en-IN")} questions`;
   renderCompare();
   setMethod(method);
+  load("data/answers.json").then(renderWritten, console.error);
   $("cutoff").oninput = (e) => {
     cutoff = Number(e.target.value);
     renderGate();

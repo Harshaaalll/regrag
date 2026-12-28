@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Benchmark: 1,212 questions | CiteClause</title>
 <meta name="description" content="How often CiteClause finds the right RBI passage, wrongly refuses, or gets fooled, measured on 1,212 questions.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CiteClause">
+<meta property="og:url" content="https://citeclause.vercel.app/benchmark">
+<meta property="og:title" content="Benchmark: 1,212 questions | CiteClause">
+<meta property="og:description" content="How often CiteClause finds the right RBI passage, wrongly refuses, or gets fooled, measured on 1,212 questions.">
+<meta property="og:image" content="https://citeclause.vercel.app/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,6 +48,16 @@
       <thead><tr><th scope="col">On the questions held back for scoring</th><th scope="col">Keyword</th><th scope="col">+&nbsp;Meaning</th><th scope="col">+&nbsp;Double-check</th></tr></thead>
       <tbody id="compare"></tbody>
     </table>
+  </section>
+
+  <section class="made" aria-labelledby="written-title" id="written" hidden>
+    <h2 id="written-title">Does the written answer hold up?</h2>
+    <p>After search, an AI can write a short answer. It must quote the rule, or say it found nothing.</p>
+    <dl class="counts">
+      <div><dt>Trick questions that still got a written answer</dt><dd id="written-trick"></dd></div>
+      <div><dt>Written answers judged right</dt><dd id="written-right"></dd></div>
+    </dl>
+    <p class="small" id="written-note"></p>
   </section>
 
   <section class="gate" aria-labelledby="gate-title" data-ready hidden>

@@ -5,6 +5,8 @@
     "embed": "node embed.mjs",
     "check": "node check.mjs",
     "eval": "node eval.mjs",
+    "answers": "node answers.mjs",
+    "start": "node serve.mjs",
     "test": "node --test tests/*.mjs"
   },
   "devDependencies": {
