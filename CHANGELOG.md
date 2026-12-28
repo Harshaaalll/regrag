@@ -2,6 +2,10 @@
 
 Newest first. One short entry per piece of work, in plain words.
 
+## 2026-12-28: demo for recruiters
+
+- The README now opens with a 19-second demo recorded on the live site: an answer with proof, a refusal, then the scores.
+
 ## 2026-12-28: written answers that must prove themselves
 
 - New button on the Ask page: "Write a short answer". Google's Gemini reads the five passages and must quote them. Code checks each quote, and hides the answer if any quote or number is not in the rules.
