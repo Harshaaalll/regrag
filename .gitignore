@@ -21,3 +21,6 @@ web/data/*
 
 # local design-tool state
 .hallmark/
+
+# Vercel project link
+.vercel/
