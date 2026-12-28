@@ -1,6 +1,9 @@
 tests/
 eval.mjs
-data/questions.json
 .env*
 .vercel
 .gitignore
+package.json
+package-lock.json
+node_modules
+embed.mjs

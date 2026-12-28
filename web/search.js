@@ -1,6 +1,8 @@
 // BM25 keyword search and the refusal cut-off. The page and the benchmark (web/eval.mjs) both import
 // this file, so the numbers shown in the app come from the code the visitor is running.
 
+import { similarities } from "./model.mjs";
+
 const K1 = 1.5;
 const B = 0.75;
 
@@ -47,7 +49,7 @@ export function search(index, query, k = 5) {
   return [...scores]
     .sort((a, b) => b[1] - a[1] || a[0] - b[0])
     .slice(0, k)
-    .map(([i, score]) => ({ chunk: index.chunks[i], score }));
+    .map(([i, score]) => ({ id: i, chunk: index.chunks[i], score }));
 }
 
 /** How strong the best match is. Raw BM25 adds up per query word, so long questions always score higher;
@@ -57,6 +59,34 @@ export function strength(query, topScore) {
   return words ? topScore / Math.sqrt(words) : 0;
 }
 
+const POOL = 50; // candidates taken from each method before joining the two lists
+const RRF_K = 60;
+
+/** Keyword search only. `score` is what the refusal cut-off is compared with. */
+export function findByKeyword(index, query, k = 5) {
+  const hits = search(index, query, k);
+  return { hits, score: strength(query, hits[0]?.score ?? 0) };
+}
+
+/** Keyword and meaning together. The two ranked lists are joined by reciprocal rank fusion, and the refusal
+ *  score adds the closest meaning match, times a weight picked on the tuning questions. */
+export function findCombined(index, vectors, query, queryVector, weight, k = 5) {
+  const keyword = search(index, query, POOL);
+  const similar = similarities(vectors, queryVector);
+  const closest = [...similar.keys()].sort((a, b) => similar[b] - similar[a]).slice(0, POOL);
+  const joined = new Map();
+  for (const list of [keyword.map((h) => h.id), closest]) {
+    list.forEach((id, rank) => joined.set(id, (joined.get(id) ?? 0) + 1 / (RRF_K + rank + 1)));
+  }
+  const hits = [...joined]
+    .sort((a, b) => b[1] - a[1] || a[0] - b[0])
+    .slice(0, k)
+    .map(([id, score]) => ({ id, chunk: index.chunks[id], score }));
+  const base = strength(query, keyword[0]?.score ?? 0);
+  const meaning = similar[closest[0]];
+  return { hits, base, meaning, score: base + weight * meaning };
+}
+
 /** What each cut-off would do to a list of { answerable, score }. */
 export function gateStats(rows, cutoff) {
   const answerable = rows.filter((r) => r.answerable);
@@ -64,6 +94,15 @@ export function gateStats(rows, cutoff) {
   const answered = answerable.filter((r) => r.score >= cutoff).length;
   const refused = unanswerable.filter((r) => r.score < cutoff).length;
   return { answerable: answerable.length, answered, unanswerable: unanswerable.length, refused };
+}
+
+/** How often a good question scores above a trick one: 0.5 is a coin toss, 1 is perfect. */
+export function separation(rows) {
+  const good = rows.filter((r) => r.answerable);
+  const trick = rows.filter((r) => !r.answerable);
+  let wins = 0;
+  for (const a of good) for (const b of trick) wins += a.score > b.score ? 1 : a.score === b.score ? 0.5 : 0;
+  return wins / (good.length * trick.length);
 }
 
 /** The cut-off with the best average of "answered when it should" and "refused when it should".

@@ -2,6 +2,11 @@
 
 ADR-style log. Newest first. The section "Original plan" below is the pre-ROADMAP plan (moved here from docs/PLAN.md on 2026-11-16, unchanged); where it conflicts with the ADRs above it, the ADRs win.
 
+## ADR-011 (2026-12-28) Test size and question set
+Harshal's rule: every benchmark uses 1,000+ questions. `questions-v1` has 1,212 (930 answerable, 282 unanswerable). Written by AI agents from sampled passages; quotes checked by code; unanswerable ones checked by a second AI against the full text. This is larger than the 150 in ROADMAP and has no human verification. A third of the questions tunes settings, the rest is scored. The set is frozen: changes make a v2.
+
+Search by meaning uses `bge-small-en-v1.5` (ADR-004) through Transformers.js, approved as the browser model. Lists are joined with equal weight; the refusal weight is chosen on the tuning third.
+
 ## ADR-010 (2026-12-28) Web app and hosting
 First public version is a static page (`web/`, no server) on Vercel, using keyword search in the browser. This is an early step before the R8 `/ask` demo. The site includes the extracted RBI text; Harshal approved this knowing RBI's current reuse terms are not confirmed. Next: meaning-based search in the browser.
 

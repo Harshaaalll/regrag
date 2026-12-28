@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 14 RBI regulations it searches | RegRAG</title>
+<meta name="description" content="The RBI Master Directions RegRAG searches, with their dates, sizes and how well each one is found.">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="regulations.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="container top-row">
+    <a class="logo" href="./" aria-label="RegRAG home">RegRAG</a>
+    <nav aria-label="Main">
+      <a href="./">Ask</a>
+      <a href="benchmark.html">Benchmark</a>
+      <a href="regulations.html" aria-current="page">Regulations</a>
+      <a href="how.html">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<section class="intro">
+    <h1 id="title">The 14 regulations</h1>
+    <p class="lead">RBI Master Directions for commercial banks, saved from the RBI website.</p>
+    <noscript><p class="notice">This page needs JavaScript.</p></noscript>
+    <div id="failed" class="notice" role="alert" hidden></div>
+  </section>
+  <section class="docs" aria-label="Regulations" data-ready hidden>
+    <p class="small">"Found" is how often the right passage was in the top 5, on scored questions about that regulation, with keyword and meaning search.</p>
+    <ul class="ruled" id="doc-list"></ul>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Not legal, compliance or financial advice. Not affiliated with the Reserve Bank of India. Check the current text on <a href="https://www.rbi.org.in">rbi.org.in</a>.</p>
+    <p>Built by <a href="https://harshaaalll.github.io/">Harshal Bhambhani</a>. <a href="https://github.com/Harshaaalll/regrag">See the code</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

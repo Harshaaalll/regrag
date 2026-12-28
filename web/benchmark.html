@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmark: 1,212 questions | RegRAG</title>
+<meta name="description" content="How often RegRAG finds the right RBI passage, wrongly refuses, or gets fooled, measured on 1,212 questions.">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="benchmark.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="container top-row">
+    <a class="logo" href="./" aria-label="RegRAG home">RegRAG</a>
+    <nav aria-label="Main">
+      <a href="./">Ask</a>
+      <a href="benchmark.html" aria-current="page">Benchmark</a>
+      <a href="regulations.html">Regulations</a>
+      <a href="how.html">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<section class="intro">
+    <h1 id="title">Tested on 1,212 questions</h1>
+    <p class="lead">Does it find the right passage, and does it know when to say no?</p>
+    <noscript><p class="notice">This page needs JavaScript.</p></noscript>
+    <div id="failed" class="notice" role="alert" hidden></div>
+  </section>
+
+  <section class="compare" aria-labelledby="compare-title" data-ready hidden>
+    <h2 id="compare-title">Adding meaning cuts wrong refusals</h2>
+    <table>
+      <thead><tr><th scope="col">On the questions held back for scoring</th><th scope="col">Keyword</th><th scope="col">Keyword and meaning</th></tr></thead>
+      <tbody id="compare"></tbody>
+    </table>
+    <p id="catch"></p>
+  </section>
+
+  <section class="gate" aria-labelledby="gate-title" data-ready hidden>
+    <h2 id="gate-title">Where should it say no?</h2>
+    <p>Bars show how strongly the questions matched. Move the cut-off: everything to its left is refused.</p>
+    <div class="chips" role="group" aria-label="Search method" id="methods"></div>
+    <div class="plot" id="plot">
+      <p class="plot-label"><span class="key key--in"></span>Answer is in the rules</p>
+      <div class="bars" id="bars-in"></div>
+      <p class="plot-label"><span class="key key--out"></span>Trick question, no answer in the rules</p>
+      <div class="bars" id="bars-out"></div>
+      <div class="cut" id="cut" aria-hidden="true"></div>
+    </div>
+    <label class="visually-hidden" for="cutoff">Refusal cut-off</label>
+    <input id="cutoff" type="range" step="any">
+    <div class="scale" aria-hidden="true"><span>Weak match</span><span>Strong match</span></div>
+    <dl class="counts" aria-live="polite">
+      <div><dt>Good questions wrongly refused</dt><dd id="wrong-refusals"></dd></div>
+      <div><dt>Trick questions let through</dt><dd id="let-through"></dd></div>
+    </dl>
+    <button class="btn" type="button" id="reset" disabled>Reset cut-off</button>
+  </section>
+
+  <section class="tested" aria-labelledby="tested-title" data-ready hidden>
+    <h2 id="tested-title">Read every question</h2>
+    <form id="find" role="search">
+      <label class="visually-hidden" for="filter-text">Find a question</label>
+      <input id="filter-text" type="search" autocomplete="off" placeholder="Find a question, such as locker">
+    </form>
+    <div class="filters" role="group" aria-label="Filter questions" id="filters"></div>
+    <p class="small" id="shown" aria-live="polite"></p>
+    <ul class="ruled" id="questions"></ul>
+    <button class="btn" type="button" id="more">Show more</button>
+  </section>
+
+  <section class="made" aria-labelledby="made-title">
+    <h2 id="made-title">How far to trust this</h2>
+    <dl>
+      <div><dt>Who wrote the questions</dt><dd>AI agents, each reading one passage at a time. No human has verified them yet.</dd></div>
+      <div><dt>Checked by code</dt><dd>Every answer has an exact quote, and code confirmed the quote is in its passage.</dd></div>
+      <div><dt>Checked twice</dt><dd>A second AI tried to answer every trick question from the rules. The 31 it could answer, or was unsure about, were removed.</dd></div>
+      <div><dt>Kept separate</dt><dd>One third of the questions set the cut-off. Only the other two thirds are scored.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Not legal, compliance or financial advice. Not affiliated with the Reserve Bank of India. Check the current text on <a href="https://www.rbi.org.in">rbi.org.in</a>.</p>
+    <p>Built by <a href="https://harshaaalll.github.io/">Harshal Bhambhani</a>. <a href="https://github.com/Harshaaalll/regrag">See the code</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
