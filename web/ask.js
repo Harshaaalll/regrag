@@ -1,23 +1,22 @@
 import { SIZE, loadChecker, loadModel } from "./model.mjs";
-import { buildIndex, findByKeyword, findCombined, recheck, tokenize, wordWeight } from "./search.js";
-import { $, dated, el, fail, load } from "./ui.js";
+import { buildIndex, findByKeyword, findCombined, keyWords, recheck, tokenize, wordWeight } from "./search.js";
+import { looksPersonal } from "./answer.mjs";
+import { $, dated, el, fail, highlighted, load, startsLater } from "./ui.js";
 
 const EXAMPLES = {
-  in: ["Is an Aadhaar number mandatory for KYC?", "What is a green deposit?"],
+  in: ["Can a bank charge overlimit fees on my credit card without my consent?", "What is a green deposit?"],
   out: ["What is the daily ATM cash withdrawal limit for a debit card?", "Who won the cricket world cup?"],
 };
 const SHOWN = 5; // passages per result, the same depth the benchmark scores
 const TRANSFORMERS = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
 const REMEMBER = "regrag-meaning";
 
-let index, docs, report, vectors, model, check;
+let index, docs, report, version, vectors, model, check;
+let saved = {}; // answers written earlier, by question; showing one costs no free quota
 let smart = false; // true once both models are ready and switched on
 let turn = 0; // the newest question; an older one that finishes late is ignored
 
 const pagesText = (c) => (c.pageEnd > c.page ? `Pages ${c.page} to ${c.pageEnd}` : `Page ${c.page}`);
-
-/** Query words worth highlighting: skip words found in so many passages that they carry little meaning. */
-const keyWords = (query) => new Set(tokenize(query).filter((w) => wordWeight(index, w) > 1.5));
 
 /** The 55-word stretch of a passage that holds the most weight of query words. */
 function excerpt(text, words) {
@@ -33,12 +32,6 @@ function excerpt(text, words) {
   const end = best.start + size;
   const part = all.slice(best.start, end).join(" ");
   return { text: `${best.start ? "… " : ""}${part}${end < all.length ? " …" : ""}`, cut: true };
-}
-
-function highlighted(node, text, words) {
-  node.replaceChildren(
-    ...text.split(/([\p{L}\p{M}\p{N}_]+)/u).map((part) => (words.has(part.toLowerCase()) ? el("mark", "", part) : part)),
-  );
 }
 
 function passage({ chunk }, words) {
@@ -80,7 +73,7 @@ function refusalReason(query, hits) {
 
 function render(query, { hits, score }, method) {
   const { cutoff, scale } = report.methods[method];
-  const words = keyWords(query);
+  const words = keyWords(index, query);
   const cards = hits.map((h) => passage(h, words));
   const found = hits.length > 0 && score >= cutoff;
   $("verdict").textContent = found ? "Found in the rules" : "Not found";
@@ -92,10 +85,83 @@ function render(query, { hits, score }, method) {
     closest.append(el("summary", "", "See the closest passages anyway"), ...cards);
     $("passages").replaceChildren(closest);
   }
+  offerAnswer(query, hits, found);
   const share = (value) => Math.max(0, Math.min(1, (value - scale[0]) / (scale[1] - scale[0])));
   $("cut").style.transform = `translateX(${100 * share(cutoff)}%)`;
   $("you").style.transform = `translateX(${100 * share(hits.length ? score : scale[0])}%)`;
   $("meter").setAttribute("aria-label", `Match strength is ${found ? "above" : "below"} the refusal cut-off`);
+}
+
+const NOTE_WRITE = "Sends your question and these passages to Google's Gemini, which may keep them. Leave out personal details.";
+const NOTE_WRITTEN = "Written by Gemini. Code found each quote word for word in the rules, but the wording can still be wrong, so read the passage.";
+const NO_ANSWER = {
+  no_answer: "The AI read these passages and found no exact answer in them.",
+  withheld: "The AI wrote an answer, but its proof was not in the passages, so it is not shown.",
+};
+const PROBLEM = {
+  quota: "The free AI allowance is used up for now. The passages below still work.",
+  too_fast: "That is a lot of questions in a minute. Wait a moment, then try again.",
+  region: "Written answers are not available in your country. The passages below still work.",
+  personal: "Your question seems to hold a personal number or email. Take it out, then try again.",
+  old_page: "This page is out of date. Refresh it, then try again.",
+};
+
+function showAnswer(answer) {
+  const claims = (answer.claims || []).map(({ claim, quote, doc: id, page, pageEnd }) => {
+    const doc = docs.get(id);
+    const box = el("div", "claim");
+    const source = el("a", "", `${doc.title}, ${pagesText({ page, pageEnd }).toLowerCase()}`);
+    source.href = `${doc.url}#page=${page}`;
+    source.target = "_blank";
+    source.rel = "noopener";
+    const proof = el("p", "small", `“${quote}” `);
+    const later = startsLater(doc);
+    proof.append(source, later ? `. Not in force until ${later}.` : "");
+    box.append(el("p", "", claim), proof);
+    return box;
+  });
+  $("written-body").replaceChildren(...(claims.length ? claims : [el("p", "", NO_ANSWER[answer.status])]));
+  $("written-note").textContent = claims.length ? NOTE_WRITTEN : "";
+  $("write").hidden = true;
+}
+
+/** Offers a written answer for a found result, or shows the saved one. */
+function offerAnswer(query, hits, found) {
+  $("written").hidden = !found;
+  if (!found) return;
+  $("written-body").replaceChildren();
+  $("write").hidden = false;
+  $("write").disabled = false;
+  $("written-note").textContent = NOTE_WRITE;
+  const ids = hits.map((h) => h.id);
+  const old = Object.hasOwn(saved, query) && saved[query];
+  // A saved "no answer" only holds for the passages the AI read. A saved answer carries its own sources.
+  if (old && (old.status === "answered" || ids.every((id) => old.passages.includes(id)))) return showAnswer(old);
+  const mine = turn;
+  $("write").onclick = async () => {
+    let problem = looksPersonal(query) ? "personal" : "";
+    if (!problem) {
+      $("write").disabled = true;
+      $("written-body").replaceChildren(el("p", "", "Writing, then checking each quote."));
+      try {
+        const response = await fetch("api/answer", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ question: query, passages: ids, version }),
+        });
+        const answer = await response.json();
+        if (response.ok) saved[query] = { ...answer, passages: ids };
+        else problem = answer.error;
+      } catch (error) {
+        console.error(error);
+        problem = "failed";
+      }
+    }
+    if (mine !== turn) return;
+    $("write").disabled = false;
+    if (!problem) return showAnswer(saved[query]);
+    $("written-body").replaceChildren(el("p", "", PROBLEM[problem] || "The AI did not reply. Try again, or read the passages below."));
+  };
 }
 
 async function ask(query, { push = true } = {}) {
@@ -106,6 +172,7 @@ async function ask(query, { push = true } = {}) {
   document.querySelectorAll("[data-q]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.q === query)));
   if (push) history.pushState(null, "", `?q=${encodeURIComponent(query)}`);
   if (!smart) return render(query, findByKeyword(index, query, SHOWN), "keyword");
+  $("written").hidden = true;
   $("verdict").textContent = "Checking the passages";
   $("reason").textContent = "Reading the best matches again to see if they fit your question.";
   $("result").setAttribute("aria-busy", "true");
@@ -184,11 +251,17 @@ $("smart").disabled = true;
 $("smart-note").textContent = NOTE_OFF;
 
 try {
-  const [corpus, saved] = await Promise.all([load("data/corpus.json"), load("data/report.json")]);
-  if (corpus.version !== saved.corpusVersion) throw new Error("The benchmark was run on a different copy of the documents");
+  const [corpus, scores, written] = await Promise.all([
+    load("data/corpus.json"),
+    load("data/report.json"),
+    load("data/answers.json").catch(() => ({ rows: {} })),
+  ]);
+  if (corpus.version !== scores.corpusVersion) throw new Error("The benchmark was run on a different copy of the documents");
   docs = new Map(corpus.docs.map((d) => [d.id, d]));
   index = buildIndex(corpus.chunks);
-  report = saved;
+  report = scores;
+  version = corpus.version;
+  if (written.corpusVersion === version) saved = written.rows;
   await ask(fromUrl(), { push: false });
   $("result").hidden = false;
   window.onpopstate = () => ask(fromUrl(), { push: false });

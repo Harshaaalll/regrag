@@ -2,6 +2,17 @@
 
 Newest first. One short entry per piece of work, in plain words.
 
+## 2026-12-28: written answers that must prove themselves
+
+- New button on the Ask page: "Write a short answer". Google's Gemini reads the five passages and must quote them. Code checks each quote, and hides the answer if any quote or number is not in the rules.
+- Trick questions were the weak spot. Search let 38 of 189 through; the AI turned away 37 of them, so 1 still gets a written answer.
+- On a random 62 good questions: 58 answered, 4 hidden by the check. An AI judge found 53 right, 3 partly right, 2 wrong.
+- The first sample was not truly random (a QA agent caught it), so it was drawn and scored again. The numbers above are from the second one.
+- Saved answers are shown for free. The free Gemini key has a daily limit; when it runs out, search still works.
+- Rules that only start on 1 April 2027 now say "not in force until". Two of the 14 documents were missing this.
+- New page `/review`: 100 questions for a person to check blind on a phone. Not done yet, so nothing is human-verified.
+- Links shared on LinkedIn or WhatsApp now show a preview image.
+
 ## 2026-12-28: new name, and a double-check before answering
 
 - The app is now called CiteClause, at citeclause.vercel.app. The old link still works. Another project already used the name RegRAG.

@@ -20,8 +20,29 @@ export function fail(error) {
   $("failed").hidden = false;
 }
 
-export const dated = (doc) => (doc.updated ? `updated ${doc.updated}` : "no update date in its title");
+// Directions that were not in force when they were saved, from their title page or commencement clause.
+const STARTS = { "397MD7DCC951F9F014A738C60E0FBC1A73D70": "2027-04-01", MD39857992A3DBE7946619F0F76DF81E472CF: "2027-04-01" };
+
+/** The start date in words while a rule is not in force yet, otherwise "". */
+export function startsLater(doc) {
+  const start = STARTS[doc.id];
+  if (!start || new Date() >= new Date(`${start}T00:00:00+05:30`)) return "";
+  return new Date(start).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+export function dated(doc) {
+  const later = startsLater(doc);
+  if (later) return `not in force until ${later}`;
+  return doc.updated ? `updated ${doc.updated}` : "no update date in its title";
+}
 export const askLink = (question) => `./?q=${encodeURIComponent(question)}`;
+
+/** Puts text in a node with the given lowercase words marked. */
+export function highlighted(node, text, words) {
+  node.replaceChildren(
+    ...text.split(/([\p{L}\p{M}\p{N}_]+)/u).map((part) => (words.has(part.toLowerCase()) ? el("mark", "", part) : part)),
+  );
+}
 
 /** Buttons where one is chosen. `options` is [[value, label]]. */
 export function choices(box, options, chosen, onChoose) {

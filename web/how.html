@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works | CiteClause</title>
-<meta name="description" content="How CiteClause searches RBI rules in the browser, decides when to refuse, and what is still missing.">
+<meta name="description" content="How CiteClause searches RBI rules in the browser, writes checked answers, decides when to refuse, and what is still missing.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CiteClause">
+<meta property="og:url" content="https://citeclause.vercel.app/how">
+<meta property="og:title" content="How it works | CiteClause">
+<meta property="og:description" content="How CiteClause searches RBI rules in the browser, writes checked answers, decides when to refuse, and what is still missing.">
+<meta property="og:image" content="https://citeclause.vercel.app/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +36,7 @@
 <main class="container">
 <section class="intro">
     <h1 id="title">How it works</h1>
-    <p class="lead">The search runs in your browser, not on a server.</p>
+    <p class="lead">Search runs in your browser. A written answer uses Google's Gemini, only when you ask.</p>
   </section>
 
   <section class="steps" aria-labelledby="steps-title">
@@ -39,14 +48,15 @@
       <li><h3>Join the two lists</h3><p>A passage ranked high by both methods rises to the top.</p></li>
       <li><h3>Double-check the best five</h3><p>A second small model reads your question and each passage together, and puts the best fit first.</p></li>
       <li><h3>Decide whether to refuse</h3><p>If the best match is under the cut-off, the app says "Not found" instead of guessing.</p></li>
+      <li><h3>Write a short answer, if you ask</h3><p>Gemini reads the five passages and must quote them, or say the answer is not there. Code then checks that each quote is in the rules word for word and that numbers match. If any part fails, the answer is not shown.</p></li>
     </ol>
   </section>
 
   <section class="made" aria-labelledby="own-title">
     <h2 id="own-title">What is built here, and what is reused</h2>
     <dl>
-      <div><dt>Built here</dt><dd>Passage splitting, the BM25 search, the joining step, the refusal cut-off, the question checks and this site.</dd></div>
-      <div><dt>Reused</dt><dd><a href="https://huggingface.co/BAAI/bge-small-en-v1.5">bge-small</a> for meaning, <a href="https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2">MiniLM</a> for the double-check, <a href="https://github.com/huggingface/transformers.js">Transformers.js</a> to run them in the browser, PyMuPDF to read PDFs.</dd></div>
+      <div><dt>Built here</dt><dd>Passage splitting, the BM25 search, the joining step, the refusal cut-off, the quote checks, the question checks and this site.</dd></div>
+      <div><dt>Reused</dt><dd><a href="https://huggingface.co/BAAI/bge-small-en-v1.5">bge-small</a> for meaning, <a href="https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2">MiniLM</a> for the double-check, Google Gemini for the written answer, <a href="https://github.com/huggingface/transformers.js">Transformers.js</a> to run them in the browser, PyMuPDF to read PDFs.</dd></div>
       <div><dt>Test questions</dt><dd>Written and checked by AI agents. <a href="benchmark.html">See how far to trust them</a>.</dd></div>
     </dl>
   </section>
@@ -57,7 +67,8 @@
       <div><dt>A match is not proof</dt><dd>The cut-off measures how close a passage is, not whether it answers you. Some trick questions still get through, and a question right at the cut-off can go either way on different devices.</dd></div>
       <div><dt>Tables</dt><dd>Text pulled from tables loses its layout, so answers inside tables are harder to find.</dd></div>
       <div><dt>English only</dt><dd>The rules and the model are in English.</dd></div>
-      <div><dt>Next</dt><dd>Short written answers, with each claim checked against its source before it is shown.</dd></div>
+      <div><dt>Written answers can be wrong</dt><dd>A real quote does not prove the sentence above it. Some answers leave out a condition. <a href="benchmark.html">See the scores</a>.</dd></div>
+      <div><dt>Free AI has limits</dt><dd>The key has a daily limit, Google may use what you send to improve its products, and visitors in the EU, UK and Switzerland cannot use it. Search always works.</dd></div>
     </dl>
   </section>
 </main>

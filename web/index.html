@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CiteClause: ask an RBI rule, get the page or a refusal</title>
 <meta name="description" content="Search 14 RBI Master Directions in your browser. Every result names its page, and weak matches are refused.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CiteClause">
+<meta property="og:url" content="https://citeclause.vercel.app/">
+<meta property="og:title" content="CiteClause: ask an RBI rule, get the page or a refusal">
+<meta property="og:description" content="Search 14 RBI Master Directions in your browser. Every result names its page, and weak matches are refused.">
+<meta property="og:image" content="https://citeclause.vercel.app/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,6 +66,12 @@
         <div class="meter" id="meter" role="img"><div class="cut" id="cut"></div><div class="you" id="you"></div></div>
         <div class="scale" aria-hidden="true"><span>Refused</span><span>Strong match</span></div>
       </div>
+      <section class="written" id="written" aria-labelledby="written-title" hidden>
+        <h3 id="written-title">Short answer</h3>
+        <div id="written-body" aria-live="polite"></div>
+        <button class="btn" type="button" id="write">Write a short answer</button>
+        <p class="small" id="written-note"></p>
+      </section>
       <div id="passages"></div>
     </div>
   </section>

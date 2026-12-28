@@ -1,0 +1,3218 @@
+{
+ "corpusVersion": "b51d7c4a4eea7c4f",
+ "model": "gemini-3.5-flash-lite",
+ "rows": {
+  "Does the bank handle crop insurance claims for farmers who took a Kisan Credit Card loan?": {
+   "id": "v1-0993",
+   "kind": "missing_term",
+   "passages": [
+    2458,
+    210,
+    211,
+    209,
+    2433
+   ],
+   "status": "no_answer"
+  },
+  "GDPR applicability to Indian banks?": {
+   "id": "v1-0994",
+   "kind": "missing_term",
+   "passages": [
+    2446,
+    2312,
+    2170,
+    1680,
+    262
+   ],
+   "status": "no_answer"
+  },
+  "Are banks permitted to record customer KYC data on a blockchain shared between several lenders?": {
+   "id": "v1-1008",
+   "kind": "missing_term",
+   "passages": [
+    87,
+    88,
+    39,
+    89,
+    29
+   ],
+   "status": "no_answer"
+  },
+  "Were banks allowed to skip classifying loans as NPA during the COVID lockdown period for small borrowers?": {
+   "id": "v1-1025",
+   "kind": "missing_term",
+   "passages": [
+    2458,
+    2457,
+    2455,
+    2459,
+    1497
+   ],
+   "status": "no_answer"
+  },
+  "Can a bank accept an NFT as collateral for a loan?": {
+   "id": "v1-1045",
+   "kind": "missing_term",
+   "passages": [
+    2024,
+    2027,
+    2028,
+    2420,
+    635
+   ],
+   "status": "no_answer"
+  },
+  "Apple Pay rules for card issuers?": {
+   "id": "v1-1047",
+   "kind": "missing_term",
+   "passages": [
+    188,
+    187,
+    181,
+    167,
+    173
+   ],
+   "status": "no_answer"
+  },
+  "What is the name of the current Central Nodal Officer for UAPA orders?": {
+   "id": "v1-1116",
+   "kind": "near_miss",
+   "passages": [
+    115,
+    127,
+    119,
+    118,
+    130
+   ],
+   "status": "no_answer"
+  },
+  "Who chaired the committee that drafted the stressed asset resolution directions?": {
+   "id": "v1-1117",
+   "kind": "near_miss",
+   "passages": [
+    1484,
+    1496,
+    1588,
+    1635,
+    1552
+   ],
+   "status": "no_answer"
+  },
+  "Which cloud service providers has RBI approved for hosting bank data?": {
+   "id": "v1-1118",
+   "kind": "near_miss",
+   "passages": [
+    39,
+    355,
+    264,
+    276,
+    353
+   ],
+   "status": "no_answer"
+  },
+  "Court jurisdiction for card disputes?": {
+   "id": "v1-1119",
+   "kind": "near_miss",
+   "passages": [
+    199,
+    187,
+    168,
+    167,
+    252
+   ],
+   "status": "no_answer"
+  },
+  "Which named person at the Reserve Bank approves a bank's request to exercise a call option on an AT1 instrument?": {
+   "id": "v1-1121",
+   "kind": "near_miss",
+   "passages": [
+    399,
+    391,
+    421,
+    413,
+    400
+   ],
+   "status": "no_answer"
+  },
+  "Maximum annual fee on credit cards?": {
+   "id": "v1-1129",
+   "kind": "near_miss",
+   "passages": [
+    2116,
+    2115,
+    182,
+    159,
+    172
+   ],
+   "status": "no_answer"
+  },
+  "For how long does the IBA keep a terminated service provider on its caution list?": {
+   "id": "v1-1132",
+   "kind": "near_miss",
+   "passages": [
+    304,
+    305,
+    294,
+    295,
+    331
+   ],
+   "status": "no_answer"
+  },
+  "What size of fireproof safe must a branch keep for abandoned locker contents?": {
+   "id": "v1-1133",
+   "kind": "near_miss",
+   "passages": [
+    1916,
+    1915,
+    1921,
+    2161,
+    1963
+   ],
+   "status": "no_answer"
+  },
+  "How many years of experience must a bank's Chief Risk Officer have?": {
+   "id": "v1-1135",
+   "kind": "near_miss",
+   "passages": [
+    987,
+    981,
+    1012,
+    982,
+    995
+   ],
+   "status": "no_answer"
+  },
+  "Who is the RBI officer that deals with complaints about a bank's collection agents?": {
+   "id": "v1-1137",
+   "kind": "near_miss",
+   "passages": [
+    2090,
+    313,
+    201,
+    200,
+    2102
+   ],
+   "status": "no_answer"
+  },
+  "On what date will RBI next change the risk weight for unrated corporate loans?": {
+   "id": "v1-1138",
+   "kind": "near_miss",
+   "passages": [
+    483,
+    485,
+    484,
+    2354,
+    1386
+   ],
+   "status": "no_answer"
+  },
+  "What rupee compensation will the Ombudsman award me if a bank sends an unsolicited credit card that I never asked for?": {
+   "id": "v1-1139",
+   "kind": "near_miss",
+   "passages": [
+    168,
+    196,
+    195,
+    246,
+    247
+   ],
+   "status": "no_answer"
+  },
+  "What is the telephone number of the Centralised Receipt and Processing Centre in Chandigarh for ombudsman complaints?": {
+   "id": "v1-1141",
+   "kind": "near_miss",
+   "passages": [
+    246,
+    247,
+    168,
+    2102,
+    167
+   ],
+   "status": "no_answer"
+  },
+  "On what exact date will RBI announce the next countercyclical capital buffer decision?": {
+   "id": "v1-1147",
+   "kind": "near_miss",
+   "passages": [
+    813,
+    812,
+    402,
+    818,
+    391
+   ],
+   "status": "no_answer"
+  },
+  "How do the risk weights on Indian home loans compare with those used by banks in the United Kingdom?": {
+   "id": "v1-1151",
+   "kind": "near_miss",
+   "passages": [
+    2347,
+    470,
+    2403,
+    2351,
+    2354
+   ],
+   "status": "no_answer"
+  },
+  "Green deposit interest rate?": {
+   "id": "v1-1159",
+   "kind": "near_miss",
+   "passages": [
+    950,
+    951,
+    949,
+    2105,
+    2104
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The extant guidelines do not permit a bank to offer a differential rate of interest on green deposits.",
+     "quote": "The extant guidelines enumerated above do not permit a bank to offer differential rate of interest on green deposits.",
+     "doc": "172MD",
+     "page": 6,
+     "pageEnd": 7
+    },
+    {
+     "claim": "A bank must pay interest on green deposits according to agreed terms and conditions and the specified directions regardless of whether the proceeds are allocated or utilized.",
+     "quote": "A bank shall pay interest on green deposits to its customers as per agreed terms and conditions and aforesaid directions irrespective of allocation / utilisation of proceeds.",
+     "doc": "172MD",
+     "page": 6,
+     "pageEnd": 7
+    }
+   ]
+  },
+  "How much does a bank charge for a duplicate locker key?": {
+   "id": "v1-1165",
+   "kind": "near_miss",
+   "passages": [
+    1909,
+    1903,
+    1908,
+    1892,
+    1902
+   ],
+   "status": "no_answer"
+  },
+  "Which auditing firm does RBI itself empanel for digital banking channel audits?": {
+   "id": "v1-1167",
+   "kind": "near_miss",
+   "passages": [
+    2316,
+    2311,
+    2314,
+    2313,
+    2319
+   ],
+   "status": "no_answer"
+  },
+  "What is the fee for KYC updation?": {
+   "id": "v1-1169",
+   "kind": "near_miss",
+   "passages": [
+    58,
+    60,
+    61,
+    14,
+    88
+   ],
+   "status": "no_answer"
+  },
+  "What is the exact percentage a bank can charge as penalty for falling below the minimum balance in a savings account?": {
+   "id": "v1-1171",
+   "kind": "near_miss",
+   "passages": [
+    1838,
+    1837,
+    1839,
+    2104,
+    758
+   ],
+   "status": "no_answer"
+  },
+  "What charge applies for cheque leaves beyond the free 25 a year for a senior citizen?": {
+   "id": "v1-1176",
+   "kind": "near_miss",
+   "passages": [
+    1797,
+    1796,
+    1795,
+    2105,
+    2102
+   ],
+   "status": "no_answer"
+  },
+  "How many different macroeconomic scenarios must a bank include when running its annual stress test, and with what probabilities?": {
+   "id": "v1-1178",
+   "kind": "near_miss",
+   "passages": [
+    923,
+    1201,
+    1202,
+    900,
+    907
+   ],
+   "status": "no_answer"
+  },
+  "What fee can an independent valuer charge for a property valuation report?": {
+   "id": "v1-1187",
+   "kind": "near_miss",
+   "passages": [
+    1116,
+    1117,
+    2363,
+    712,
+    2362
+   ],
+   "status": "no_answer"
+  },
+  "What exact wording must a bank use in its transaction alert SMS?": {
+   "id": "v1-1189",
+   "kind": "near_miss",
+   "passages": [
+    1746,
+    2319,
+    2320,
+    1766,
+    231
+   ],
+   "status": "no_answer"
+  },
+  "What is the name of the RBI officer who handles complaints about recovery agents?": {
+   "id": "v1-1195",
+   "kind": "near_miss",
+   "passages": [
+    2090,
+    201,
+    2079,
+    200,
+    2078
+   ],
+   "status": "no_answer"
+  },
+  "What fine does a card issuer have to pay if its co-branding partner misuses customer account data?": {
+   "id": "v1-1198",
+   "kind": "near_miss",
+   "passages": [
+    221,
+    220,
+    223,
+    218,
+    219
+   ],
+   "status": "no_answer"
+  },
+  "How many days will RBI take to approve a bank subsidiary for credit card business?": {
+   "id": "v1-1199",
+   "kind": "near_miss",
+   "passages": [
+    164,
+    2068,
+    163,
+    178,
+    195
+   ],
+   "status": "no_answer"
+  },
+  "What credit score do I need to qualify for a bank loan?": {
+   "id": "v1-1201",
+   "kind": "near_miss",
+   "passages": [
+    1540,
+    2371,
+    612,
+    1119,
+    808
+   ],
+   "status": "no_answer"
+  },
+  "How do India's periodic KYC updation intervals compare with Singapore's?": {
+   "id": "v1-1204",
+   "kind": "near_miss",
+   "passages": [
+    58,
+    2203,
+    61,
+    60,
+    62
+   ],
+   "status": "no_answer"
+  },
+  "How many working days does RBI usually take to approve a Section 35B application once filed through the Pravaah portal?": {
+   "id": "v1-1208",
+   "kind": "near_miss",
+   "passages": [
+    1025,
+    1027,
+    1028,
+    1029,
+    1026
+   ],
+   "status": "no_answer"
+  },
+  "How many expatriates can a foreign bank's Indian subsidiary employ?": {
+   "id": "v1-1212",
+   "kind": "near_miss",
+   "passages": [
+    2226,
+    2227,
+    1030,
+    373,
+    415
+   ],
+   "status": "no_answer"
+  },
+  "How long must a capital instrument run before the issuer can call it?": {
+   "id": "v1-0393",
+   "kind": "answerable",
+   "passages": [
+    421,
+    399,
+    391,
+    413,
+    872
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank may issue instruments with a call option permissible after the instrument has run for at least five years.",
+     "quote": "The call option on the instrument is permissible after the instrument has run for at least five years",
+     "doc": "151MD",
+     "page": 54,
+     "pageEnd": 55
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Is a state-owned company a related party of a government bank only because the government owns both?": {
+   "id": "v1-0392",
+   "kind": "answerable",
+   "passages": [
+    1070,
+    1069,
+    1113,
+    66,
+    65
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Government of India or State Government-owned or controlled entities are not treated as related parties to a government-owned bank merely due to common government ownership or control.",
+     "quote": "Government of India / State Government-owned or controlled entities shall not be treated as related parties to a government-owned bank just by virtue of the fact that the Government has the common ownership or control of such entities.",
+     "doc": "157MD",
+     "page": 8,
+     "pageEnd": 9
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What volatility shift goes into the options risk grid?": {
+   "id": "v1-0394",
+   "kind": "answerable",
+   "passages": [
+    710,
+    709,
+    703,
+    708,
+    941
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The volatility shift used in the options risk grid entails a single change equal to a shift of + 25 per cent and - 25 per cent.",
+     "quote": "A single change in the volatility of the underlying rate or price equal to a shift in volatility of + 25 per cent and - 25 per cent is expected to be sufficient in most cases.",
+     "doc": "151MD",
+     "page": 235,
+     "pageEnd": 236
+    }
+   ],
+   "judged": "right",
+   "why": "Matches source; omits that RBI may require another shift."
+  },
+  "Which team reports the liquidity risk profile to the asset liability committee?": {
+   "id": "v1-0397",
+   "kind": "answerable",
+   "passages": [
+    1155,
+    1156,
+    1150,
+    1160,
+    1184
+   ],
+   "status": "no_answer"
+  },
+  "After how many days past due is credit risk presumed to have risen significantly?": {
+   "id": "v1-0396",
+   "kind": "answerable",
+   "passages": [
+    2486,
+    2342,
+    541,
+    1473,
+    1214
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Credit risk is presumed to have increased significantly when contractual payments are more than 30 days past due, unless there is reasonable and supportable information to rebut this.",
+     "quote": "notwithstanding that contractual payments are more than 30 days past due",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 23,
+     "pageEnd": 23
+    }
+   ],
+   "judged": "right",
+   "why": "30 days, rebuttable: matches para 34-35; omits revolving-facility rule. Directions effective April 2027."
+  },
+  "How are Level 1 liquid assets adjusted for repo and reverse repo against other securities?": {
+   "id": "v1-0840",
+   "kind": "answerable",
+   "passages": [
+    1293,
+    1292,
+    1294,
+    1291,
+    1448
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Adjusted Level 1 assets are calculated by adding cash lent under reverse repo transactions and subtracting cash borrowed under repo transactions for up to 30 days against non-Level 1 HQLA.",
+     "quote": "Adjusted Level 1 assets are, therefore, arrived at by adding back the amount of cash lent under reverse repo transactions and by subtracting the amount of cash borrowed under repo transactions, for maturity up to 30 days against non-Level 1 HQLA.",
+     "doc": "163MD",
+     "page": 60,
+     "pageEnd": 60
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can vendor staff see all customer information?": {
+   "id": "v1-0843",
+   "kind": "answerable",
+   "passages": [
+    284,
+    283,
+    287,
+    35,
+    108
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Vendor staff access to customer information is strictly limited to a need to know basis for performing the outsourced function.",
+     "quote": "Access to customer information by a service provider or its staff shall be on a ‘need to know’ basis, i.e., limited to those areas where the information is required in order to perform the outsourced function.",
+     "doc": "171MD",
+     "page": 15,
+     "pageEnd": 15
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What is a green deposit?": {
+   "kind": "example",
+   "passages": [
+    950,
+    951,
+    948,
+    949,
+    952
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A green deposit is an interest-bearing deposit received by a bank for a fixed period, with proceeds earmarked for green finance allocation.",
+     "quote": "green deposit means an interest-bearing deposit, received by a bank for a fixed period and the proceeds of which are earmarked for allocation towards green finance",
+     "doc": "172MD",
+     "page": 3,
+     "pageEnd": 5
+    }
+   ]
+  },
+  "How many days will RBI take to approve a request to start a new digital banking channel?": {
+   "id": "v1-1126",
+   "kind": "near_miss",
+   "passages": [
+    2316,
+    2315,
+    2314,
+    2319,
+    2313
+   ],
+   "status": "no_answer"
+  },
+  "How much extra provision is due at the end of the review period for a restructured account?": {
+   "id": "v1-0842",
+   "kind": "answerable",
+   "passages": [
+    1545,
+    1546,
+    1544,
+    1529,
+    1528
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must make an additional specific provision of 15 per cent at the end of the Review Period for an account referred to in paragraphs 61 and 62.",
+     "quote": "A bank shall make additional specific provision of 15 per cent for an account referred to in paragraph 61 and 62 at the end of the Review Period.",
+     "doc": "165MD",
+     "page": 24,
+     "pageEnd": 24
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Which circular repealed the old outsourcing instructions for commercial banks?": {
+   "id": "v1-0844",
+   "kind": "answerable",
+   "passages": [
+    360,
+    361,
+    109,
+    1435,
+    1650
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The old outsourcing instructions for commercial banks were repealed by circular DOR.RRC.REC.302/33-01-010/2025-26 dated November 28, 2025.",
+     "quote": "as communicated vide circular DOR.RRC.REC.302/33-01-010/2025-26 dated November 28, 2025.",
+     "doc": "171MD",
+     "page": 43,
+     "pageEnd": 43
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Is RBI approval needed for card co-branding?": {
+   "id": "v1-0846",
+   "kind": "answerable",
+   "passages": [
+    215,
+    221,
+    224,
+    249,
+    218
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Prior approval of the Reserve Bank is not necessary for issuing co-branded debit, prepaid, and credit cards, provided conditions in the chapter are met.",
+     "quote": "Prior approval of the Reserve Bank is not necessary for the issuance of co-branded debit cards, co-branded prepaid cards and co-branded credit cards subject to conditions stipulated under this chapter.",
+     "doc": "155MD",
+     "page": 22,
+     "pageEnd": 22
+    },
+    {
+     "claim": "Banks do not need prior approval to become a co-branding partner of card-issuers.",
+     "quote": "Prior approval shall not be required by the banks to become a co-branding partner of card-issuers.",
+     "doc": "155MD",
+     "page": 23,
+     "pageEnd": 24
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "To whom is the written outcome of the ICAAP periodically sent within the bank?": {
+   "id": "v1-0848",
+   "kind": "answerable",
+   "passages": [
+    740,
+    786,
+    778,
+    728,
+    726
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The ICAAP is periodically submitted by a bank to its Board of Directors.",
+     "quote": "ICAAP shall be periodically submitted by a bank to its Board of Directors.",
+     "doc": "151MD",
+     "page": 259,
+     "pageEnd": 259
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What must an IT outsourcing exit plan include?": {
+   "id": "v1-0610",
+   "kind": "answerable",
+   "passages": [
+    343,
+    342,
+    341,
+    344,
+    340
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The exit strategy must include plans for various exit or termination scenarios and specify the minimum period required to execute them.",
+     "quote": "The strategy shall include plans for different scenarios of exit or termination of services with stipulation of minimum period to execute such plans, as necessary.",
+     "doc": "171MD",
+     "page": 34,
+     "pageEnd": 34
+    },
+    {
+     "claim": "When documenting its exit strategy, a bank must identify alternative arrangements such as using a different service provider or performing the service itself.",
+     "quote": "In documenting its exit strategy, a bank shall, inter alia, identify alternative arrangements, which may include performing the service by a different service provider, or by the bank itself.",
+     "doc": "171MD",
+     "page": 34,
+     "pageEnd": 34
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "How many cheque leaves a year come with a basic savings account?": {
+   "id": "v1-0868",
+   "kind": "answerable",
+   "passages": [
+    1796,
+    1797,
+    1795,
+    1767,
+    2105
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A Basic Savings Bank Deposit account includes a cheque book with a minimum of 25 cheque leaves per year, provided the customer requests it.",
+     "quote": "Cheque book with minimum 25 cheque leaves per year",
+     "doc": "170MD",
+     "page": 37,
+     "pageEnd": 38
+    }
+   ],
+   "judged": "right",
+   "why": "25 leaves matches; on-request condition supported by para 86A."
+  },
+  "Can a bank charge overlimit fees on my credit card without my consent?": {
+   "id": "v1-0611",
+   "kind": "answerable",
+   "passages": [
+    171,
+    172,
+    173,
+    185,
+    196
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "No overlimit can be provided and no overlimit charges can be levied unless explicit consent has been obtained from the cardholder for the overlimit facility.",
+     "quote": "Unless explicit consent has been obtained from the cardholder for the overlimit facility, no overlimit can either be provided or overlimit charges be levied.",
+     "doc": "155MD",
+     "page": 10,
+     "pageEnd": 10
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can the surviving joint holder break a fixed deposit early after the other holder dies?": {
+   "id": "v1-0603",
+   "kind": "answerable",
+   "passages": [
+    1854,
+    1856,
+    1855,
+    1955,
+    1852
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A surviving joint depositor can make a premature withdrawal after the death of the other joint holder only if a specific joint mandate was given by all depositors.",
+     "quote": "in case of joint accounts with survivorship clause, if a specific mandate is furnished by all the depositors jointly to the bank, either at the time of placing the term deposit or anytime subsequently during the tenure of the deposit, then premature withdrawal option shall be allowed to the survivor(s) on the death of any of the depositors, without seeking the concurrence of the legal heir(s) of the deceased joint deposit holder.",
+     "doc": "170MD",
+     "page": 84,
+     "pageEnd": 85
+    }
+   ],
+   "judged": "right",
+   "why": "Matches para 180 and para 297 mandate rule; omits the heirs-consent route."
+  },
+  "Which date is recorded as the NPA date when an account is classified in the day-end run?": {
+   "id": "v1-0673",
+   "kind": "answerable",
+   "passages": [
+    2466,
+    2617,
+    2616,
+    2457,
+    2628
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The NPA classification date is the calendar date for which the day-end process is run.",
+     "quote": "Classification of borrower accounts as NPA shall be done as part of day-end process for the relevant date and the NPA classification date shall be the calendar date for which the day-end process is run.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 17,
+     "pageEnd": 18
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "When does a currency count as significant for intraday liquidity reporting?": {
+   "id": "v1-0614",
+   "kind": "answerable",
+   "passages": [
+    1238,
+    1237,
+    1219,
+    1227,
+    1228
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A currency is considered significant if the aggregate liabilities denominated in that currency amount to 5 per cent or more of the bank’s total liabilities.",
+     "quote": "A currency is considered ‘significant’ if the aggregate liabilities denominated in that currency amount to 5 per cent or more of the bank’s total liabilities.",
+     "doc": "163MD",
+     "page": 42,
+     "pageEnd": 43
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "RSF 15 per cent applies to which assets?": {
+   "id": "v1-0602",
+   "kind": "answerable",
+   "passages": [
+    1394,
+    1377,
+    1375,
+    1376,
+    1383
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Reverse repos with financial institutions that have residual maturity of less than six months and are secured by other assets receive a 15 per cent RSF factor.",
+     "quote": "Reverse repos with financial institutions that have residual maturity of less than six months and secured by other assets shall receive a 15 per cent RSF factor",
+     "doc": "163MD",
+     "page": 93,
+     "pageEnd": 93
+    }
+   ],
+   "judged": "partly",
+   "why": "Gives only reverse repos; omits unencumbered Level 2A assets and other short unencumbered loans to financial institutions (para 233)."
+  },
+  "Minimum capital ratio for a foreign bank's wholly owned subsidiary in its first years?": {
+   "id": "v1-0670",
+   "kind": "answerable",
+   "passages": [
+    372,
+    437,
+    435,
+    373,
+    438
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A foreign bank's wholly owned subsidiary operating in India must maintain a minimum capital adequacy ratio of 10 percent on a continuous basis for an initial period of three years from the commencement of its operations.",
+     "quote": "The WOS shall, however, maintain a minimum capital adequacy ratio, on a continuous basis for an initial period of three years from the commencement of its operations, at 10 per cent.",
+     "doc": "151MD",
+     "page": 11,
+     "pageEnd": 12
+    }
+   ],
+   "judged": "right",
+   "why": "10% for three years matches; omits buffers on top."
+  },
+  "Formula for exposure value after collateral and haircuts?": {
+   "id": "v1-0615",
+   "kind": "answerable",
+   "passages": [
+    642,
+    650,
+    2424,
+    638,
+    2421
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For a collateralised transaction, the exposure amount after risk mitigation is calculated using the specified formula.",
+     "quote": "E* = max {0, [E x (1 + He) - C x (1 - Hc - Hfx)]}",
+     "doc": "151MD",
+     "page": 190,
+     "pageEnd": 192
+    }
+   ],
+   "judged": "partly",
+   "why": "Asked for the formula; claim only says \"the specified formula\". The formula appears only in the quote."
+  },
+  "Can banks get outside parties to validate vendor models?": {
+   "id": "v1-0601",
+   "kind": "answerable",
+   "passages": [
+    2595,
+    2594,
+    2593,
+    2586,
+    2591
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Banks are permitted to consider external validation for third-party models, provided that such validation is independent and reliable.",
+     "quote": "Banks may consider external validation of third-party models. In such cases, banks shall ensure that the external validation is independent and reliable.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 53,
+     "pageEnd": 53
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "How long after MEA notification can frozen funds be released for basic expenses if nobody objects?": {
+   "id": "v1-0671",
+   "kind": "answerable",
+   "passages": [
+    149,
+    80,
+    147,
+    127,
+    129
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For DPRK sanctions, frozen funds can be accessed for basic expenses in the absence of a negative decision by the UNSC or its Committee within 5 working days of the MEA notification.",
+     "quote": "in the absence of a negative decision by the UNSC or its Committee within 5 working days of such notification.",
+     "doc": "rbi_cb_kyc_directions_2025",
+     "page": 97,
+     "pageEnd": 98
+    },
+    {
+     "claim": "For UAPA orders, frozen funds can be accessed for basic expenses in the absence of a negative decision within 48 hours of the MEA notification.",
+     "quote": "and in the absence of a negative decision within 48 hours of such notification;",
+     "doc": "rbi_cb_kyc_directions_2025",
+     "page": 84,
+     "pageEnd": 85
+    }
+   ],
+   "judged": "right",
+   "why": "Gives 48 hours for UAPA and 5 working days for the other order; both supported. \"DPRK\" label is not in the quoted passage."
+  },
+  "When does a bank reverse the extra provisions it made on a delayed infrastructure project loan?": {
+   "id": "v1-0665",
+   "kind": "answerable",
+   "passages": [
+    1528,
+    2550,
+    1594,
+    1606,
+    1491
+   ],
+   "status": "no_answer"
+  },
+  "Who has the final say on interpreting the digital banking channels authorisation directions?": {
+   "id": "v1-0863",
+   "kind": "answerable",
+   "passages": [
+    2312,
+    2311,
+    2316,
+    2313,
+    2314
+   ],
+   "status": "no_answer"
+  },
+  "Are directors of a private bank allowed to print the bank's logo on their visiting cards?": {
+   "id": "v1-0600",
+   "kind": "answerable",
+   "passages": [
+    1009,
+    1045,
+    1062,
+    1030,
+    993
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Directors of a Private Sector Bank are prohibited from displaying the logos or distinctive design of the bank on their visiting cards, though they may indicate their directorship.",
+     "quote": "display the logos or distinctive design of the PVB on their visiting card/ letter head. They may indicate their directorship of the PVB on their visiting card or letter heads.",
+     "doc": "149MD",
+     "page": 29,
+     "pageEnd": 30
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can a card issuer share my details with other companies?": {
+   "id": "v1-0676",
+   "kind": "answerable",
+   "passages": [
+    219,
+    234,
+    218,
+    200,
+    169
+   ],
+   "status": "no_answer"
+  },
+  "What must a company have documented at the start for a derivative to count as a financial hedge?": {
+   "id": "v1-0664",
+   "kind": "answerable",
+   "passages": [
+    2382,
+    1067,
+    1071,
+    1271,
+    1371
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For a derivative contract to be considered a financial hedge, the entity or individual must have documented its purpose and strategy at the inception of the contract.",
+     "quote": "Financial hedge shall be considered only where the entity/individual has documented the purpose and the strategy for hedging at inception of the derivative contract",
+     "doc": "397MD7DCC951F9F014A738C60E0FBC1A73D70",
+     "page": 41,
+     "pageEnd": 41
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Where must duplicate master keys for safe deposit lockers be kept?": {
+   "id": "v1-0862",
+   "kind": "answerable",
+   "passages": [
+    1903,
+    1904,
+    1887,
+    1943,
+    1901
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The duplicate master keys must be deposited with another branch of the bank.",
+     "quote": "The duplicate master keys shall be deposited with another branch of the bank.",
+     "doc": "170MD",
+     "page": 71,
+     "pageEnd": 72
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Does a public sector bank need a company secretary?": {
+   "id": "v1-0858",
+   "kind": "answerable",
+   "passages": [
+    989,
+    988,
+    973,
+    1113,
+    1003
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A public sector bank must appoint a qualified Company Secretary to act as the Secretary to the Board.",
+     "quote": "A PSB shall appoint a qualified Company Secretary as the Secretary to the Board.",
+     "doc": "149MD",
+     "page": 18,
+     "pageEnd": 19
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Why are haircuts applied to collateral when calculating capital for a repo?": {
+   "id": "v1-0617",
+   "kind": "answerable",
+   "passages": [
+    2421,
+    638,
+    650,
+    651,
+    2427
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Haircuts are applied to collateral to account for possible future fluctuations in its value caused by market movements.",
+     "quote": "The bank shall adjust both, the amount of the exposure to the counterparty and the value of any collateral received in support of that counterparty, to account for possible future fluctuations in the value of either, occasioned by market movements. These adjustments are referred to as ‘haircuts’.",
+     "doc": "151MD",
+     "page": 187,
+     "pageEnd": 188
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "How do written credit default swaps enter the leverage ratio?": {
+   "id": "v1-0607",
+   "kind": "answerable",
+   "passages": [
+    833,
+    832,
+    830,
+    829,
+    878
+   ],
+   "status": "no_answer"
+  },
+  "Should gold loans be bucketed under secured retail loans for expected credit loss provisioning?": {
+   "id": "v1-0861",
+   "kind": "answerable",
+   "passages": [
+    2548,
+    2547,
+    507,
+    2491,
+    2026
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Gold loans shall not be grouped under broader categories such as secured retail loans for the computation of expected credit losses.",
+     "quote": "Such loans shall not be grouped under broader categories such as “secured retail loans” for the computation of ECL or the application of prudential floors.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 41,
+     "pageEnd": 41
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Claimant can't sign the settlement form for a locker or safe custody claim, is a thumb impression accepted and who must witness it?": {
+   "id": "v1-0859",
+   "kind": "answerable",
+   "passages": [
+    2129,
+    2136,
+    1967,
+    1979,
+    1784
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "If a claimant is unable to sign, they may use a thumb impression in the presence of a witness known to the bank.",
+     "quote": "In case a claimant is unable to sign, she / he may place the thumb impression in the presence of a witness known to the bank.",
+     "doc": "170MD",
+     "page": 145,
+     "pageEnd": 145
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What happens to an old project loan if there is a fresh credit event or a change in its material terms?": {
+   "id": "v1-0618",
+   "kind": "answerable",
+   "passages": [
+    1607,
+    1587,
+    1586,
+    1606,
+    1595
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "In case of any resolution of a fresh credit event or change in material terms and conditions in the loan contract in projects where financial closure was achieved as on October 1, 2025, the provisions stipulated in paragraph 120 shall apply as if the projects were sanctioned on or after October 1, 2025.",
+     "quote": "in case of any resolution of a fresh credit event and / or change in material terms and conditions in the loan contract in such projects, the provisions stipulated in paragraph 120 shall apply to these projects as if these were sanctioned on or after October 1, 2025.",
+     "doc": "165MD",
+     "page": 39,
+     "pageEnd": 39
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What is the age range for someone standing as an elected director of a public sector bank?": {
+   "id": "v1-0606",
+   "kind": "answerable",
+   "passages": [
+    995,
+    973,
+    976,
+    978,
+    977
+   ],
+   "status": "no_answer"
+  },
+  "In which languages must branches put up notices about local level committees handling guardianship certificates for persons with autism and cerebral palsy?": {
+   "id": "v1-0674",
+   "kind": "answerable",
+   "passages": [
+    1790,
+    1789,
+    1787,
+    1791,
+    1788
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Bank branches must display essential details about Local Level Committees in English, Hindi, or the local language, or a combination of these in a conspicuous place.",
+     "quote": "A bank shall ensure that its branches display in a conspicuous place in the local language and English / Hindi (or both):",
+     "doc": "170MD",
+     "page": 43,
+     "pageEnd": 43
+    }
+   ],
+   "judged": "wrong",
+   "why": "Source requires the local language AND English/Hindi (or both); answer lets a branch use English or Hindi alone."
+  },
+  "How recently must a rating agency have reviewed a rating for it to be usable for risk weighting?": {
+   "id": "v1-0698",
+   "kind": "answerable",
+   "passages": [
+    612,
+    2400,
+    2399,
+    609,
+    608
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The rating agency must have reviewed the rating at least once during the previous 15 months for it to be eligible for risk weighting.",
+     "quote": "The rating agency should have reviewed the rating at least once during the previous 15 months.",
+     "doc": "151MD",
+     "page": 178,
+     "pageEnd": 178
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Which state debt relief schemes do these lender instructions cover, going by notification date?": {
+   "id": "v1-0860",
+   "kind": "answerable",
+   "passages": [
+    1655,
+    1654,
+    1612,
+    1625,
+    1658
+   ],
+   "status": "no_answer"
+  },
+  "Where should locker charges be displayed?": {
+   "id": "v1-0856",
+   "kind": "answerable",
+   "passages": [
+    1923,
+    1909,
+    2112,
+    2113,
+    1908
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must display updated information on all kinds of charges for safe deposit lockers and safe custody articles on its website.",
+     "quote": "A bank shall display updated information on all kinds of charges for safe deposit lockers and safe custody articles on its website.",
+     "doc": "170MD",
+     "page": 77,
+     "pageEnd": 77
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Maximum number of authorised signatories a bank can name for its refund claims on unclaimed deposits?": {
+   "id": "v1-0619",
+   "kind": "answerable",
+   "passages": [
+    2234,
+    1882,
+    2184,
+    2232,
+    1684
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank can designate a maximum of 10 officers as authorised signatories to operate its DEA Fund account jointly.",
+     "quote": "A bank shall designate up to a maximum of 10 officers as authorised signatories to operate the bank’s DEA Fund account jointly",
+     "doc": "174MD",
+     "page": 12,
+     "pageEnd": 12
+    }
+   ],
+   "judged": "right",
+   "why": "Maximum 10 matches para 21."
+  },
+  "When a borrower dies, can the bank insist on legal representation before releasing the other assets?": {
+   "id": "v1-0605",
+   "kind": "answerable",
+   "passages": [
+    2019,
+    1855,
+    1996,
+    1854,
+    1582
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must not insist upon legal representation for releasing other assets of a deceased borrower, regardless of the amount involved.",
+     "quote": "A bank shall not insist upon legal representation for release of other assets of a deceased borrower irrespective of the amount involved.",
+     "doc": "170MD",
+     "page": 106,
+     "pageEnd": 107
+    }
+   ],
+   "judged": "partly",
+   "why": "Omits next sentence: bank may call for succession certificates in disputes or where heirship is reasonably doubted."
+  },
+  "Are dividend pushers allowed on bank capital instruments?": {
+   "id": "v1-0661",
+   "kind": "answerable",
+   "passages": [
+    393,
+    400,
+    402,
+    391,
+    394
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Dividend pushers are prohibited because banks must have full discretion at all times to cancel distributions or payments.",
+     "quote": "Due to full discretion at all times to cancel distributions / payments, ‘dividend pushers’ are prohibited.",
+     "doc": "151MD",
+     "page": 27,
+     "pageEnd": 28
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Which documents does a bank need to open an account for an unregistered partnership or association?": {
+   "id": "v1-0699",
+   "kind": "answerable",
+   "passages": [
+    53,
+    50,
+    52,
+    49,
+    7
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For an unincorporated association or body of individuals, which includes unregistered trusts and partnership firms, the bank must obtain a resolution of the managing body, PAN or Form No. 60, a power of attorney, paragraph 23 documents for beneficial owners or attorneys, and information to establish legal existence.",
+     "quote": "For opening an account of an unincorporated association or a body of individuals, the bank shall obtain the certified copies of each of the following documents or the equivalent e-documents thereof: (1) Resolution of the managing body of such association or body of individuals (2) PAN or Form No. 60 of the unincorporated association or a body of individuals (3) Power of attorney granted to transact on its behalf (4) Documents, as specified in paragraph 23, relating to beneficial owner, managers, officers or employees, as the case may be, holding an attorney to transact on its behalf and (5) Such information as may be required by the bank to collectively establish the legal existence of such an association or body of individuals.",
+     "doc": "rbi_cb_kyc_directions_2025",
+     "page": 38,
+     "pageEnd": 39
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "How is interim finance treated once the adjudicating authority approves the resolution plan?": {
+   "id": "v1-0857",
+   "kind": "answerable",
+   "passages": [
+    1549,
+    1548,
+    1536,
+    1551,
+    1550
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Upon the approval of the resolution plan by the Adjudicating Authority, interim finance is treated according to the norms applicable to additional finance as specified in paragraphs 55 and 56.",
+     "quote": "Subsequently, upon approval of the resolution plan by the Adjudicating Authority, treatment of such interim finance shall be as per the norms applicable to additional finance, as per paragraphs 55 and 56.",
+     "doc": "165MD",
+     "page": 25,
+     "pageEnd": 25
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Maximum approval layers for export loans?": {
+   "id": "v1-0604",
+   "kind": "answerable",
+   "passages": [
+    2075,
+    2074,
+    2077,
+    2072,
+    1563
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The total number of layers involved in decision-making for export finance should ideally not exceed three.",
+     "quote": "It would be desirable to ensure that the total number of layers involved in decision-making in regard to export finance does not exceed three.",
+     "doc": "170MD",
+     "page": 118,
+     "pageEnd": 118
+    }
+   ],
+   "judged": "right",
+   "why": "Three, correctly shown as desirable, not mandatory."
+  },
+  "Do perpetual preference share proceeds attract CRR and SLR?": {
+   "id": "v1-0904",
+   "kind": "answerable",
+   "passages": [
+    420,
+    419,
+    872,
+    1461,
+    2488
+   ],
+   "status": "no_answer"
+  },
+  "What is the auditor certifying on the bank's returns under the Depositor Education and Awareness Fund scheme?": {
+   "id": "v1-0866",
+   "kind": "answerable",
+   "passages": [
+    2247,
+    2246,
+    2239,
+    2240,
+    2172
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The auditor provides a reasonable assurance on whether the bank correctly compiled the returns filed with the RBI in accordance with the Depositor Education and Awareness Fund Scheme, 2014.",
+     "quote": "provide a reasonable assurance whether the returns filed by the bank with the RBI have been correctly compiled by the bank in accordance with the Depositor Education and Awareness Fund Scheme, 2014",
+     "doc": "174MD",
+     "page": 45,
+     "pageEnd": 45
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Under what condition can minority interest in a bank's subsidiary be counted as group capital?": {
+   "id": "v1-0905",
+   "kind": "answerable",
+   "passages": [
+    435,
+    436,
+    438,
+    373,
+    437
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Minority interest supporting a subsidiary's risks is included in the group's CET1 capital only if there is considerable explicit or implicit assurance that it will be available to absorb losses at the consolidated level and the subsidiary is a bank.",
+     "quote": "The minority interest shall be recognised only in cases where there is considerable explicit or implicit assurance that the minority interest which is supporting the risks of the subsidiary shall be available to absorb the losses at the consolidated level. Accordingly, the portion of minority interest which supports risks in a subsidiary, which is a bank, shall be included in group’s CET1 capital.",
+     "doc": "151MD",
+     "page": 68,
+     "pageEnd": 69
+    }
+   ],
+   "judged": "partly",
+   "why": "True to para 27(1), but omits that the instrument must meet the same criteria as the bank's own capital."
+  },
+  "At what levels should credit concentration risk be calculated?": {
+   "id": "v1-0865",
+   "kind": "answerable",
+   "passages": [
+    759,
+    760,
+    752,
+    769,
+    764
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Credit concentration risk calculations must be performed at the counterparty, portfolio, and asset class levels.",
+     "quote": "the credit concentration risk calculations shall be performed at the counterparty level (i.e., large exposures), at the portfolio level (i.e., sectoral and geographical concentrations) and at the asset class level (i.e., liability and assets concentrations).",
+     "doc": "151MD",
+     "page": 275,
+     "pageEnd": 276
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What collateral haircut applies if a bank lends against non-investment grade corporate securities?": {
+   "id": "v1-0855",
+   "kind": "answerable",
+   "passages": [
+    647,
+    2427,
+    2421,
+    638,
+    646
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For transactions where a bank lends non-eligible instruments such as non-investment grade corporate securities, the haircut applied on an exposure is 30 per cent.",
+     "quote": "For transactions in which banks’ exposures are unrated or bank lends non- eligible instruments (i.e. non-investment grade corporate securities), the haircut to be applied on an exposure shall be 30 per cent.",
+     "doc": "397MD7DCC951F9F014A738C60E0FBC1A73D70",
+     "page": 71,
+     "pageEnd": 72
+    }
+   ],
+   "judged": "wrong",
+   "why": "30% is from the 2026 Directions, in force only from 1 April 2027; in-force 151MD para says 25%. No date given."
+  },
+  "Who must approve a bank's policy on green deposits?": {
+   "id": "v1-0678",
+   "kind": "answerable",
+   "passages": [
+    949,
+    950,
+    951,
+    14,
+    1689
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank that wants to raise green deposits must put in place a comprehensive Board-approved policy on Green Deposits.",
+     "quote": "A bank desirous of raising green deposits shall put in place comprehensive Board-approved policies on Green Deposits and Financing Framework",
+     "doc": "172MD",
+     "page": 5,
+     "pageEnd": 6
+    },
+    {
+     "claim": "The bank's Board-approved policy on green deposits must lay down all details for the issuance and allocation of such deposits.",
+     "quote": "The Board-approved policy on green deposits of a bank shall lay down all aspects, in detail, for the issuance and allocation of green deposits.",
+     "doc": "172MD",
+     "page": 6,
+     "pageEnd": 7
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can a mortgage guarantee be recognised when risk-weighting home loans?": {
+   "id": "v1-0662",
+   "kind": "answerable",
+   "passages": [
+    656,
+    2431,
+    657,
+    655,
+    468
+   ],
+   "status": "no_answer"
+  },
+  "Who sets liquidity risk tolerance for each business line?": {
+   "id": "v1-0864",
+   "kind": "answerable",
+   "passages": [
+    1151,
+    1145,
+    1180,
+    1466,
+    1181
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The Board approves the risk tolerance of individual business lines to align risk-taking incentives and liquidity risk exposure.",
+     "quote": "The Board shall approve the risk tolerance of individual business lines, for the bank to align the risk-taking incentives and the liquidity risk exposure of each business line.",
+     "doc": "163MD",
+     "page": 11,
+     "pageEnd": 12
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Locker holder wants insurance cover for contents from the bank?": {
+   "id": "v1-0852",
+   "kind": "answerable",
+   "passages": [
+    1922,
+    1921,
+    1958,
+    1957,
+    1963
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank is not under any liability to insure the contents of a locker against any risk whatsoever.",
+     "quote": "it would not be under any liability to insure the contents of the locker against any risk whatsoever.",
+     "doc": "170MD",
+     "page": 77,
+     "pageEnd": 77
+    },
+    {
+     "claim": "Banks are prohibited under any circumstances from directly or indirectly offering any insurance product to locker hirers for the insurance of locker contents.",
+     "quote": "The bank shall under no circumstances offer, directly or indirectly, any insurance product to its locker hirers for insurance of locker contents.",
+     "doc": "170MD",
+     "page": 77,
+     "pageEnd": 77
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "When does a bank close a credit card that the customer has not used?": {
+   "id": "v1-0609",
+   "kind": "answerable",
+   "passages": [
+    179,
+    180,
+    168,
+    185,
+    160
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "If a credit card remains unused for more than one year, the card-issuer shall initiate the closure process after notifying the cardholder and waiting 30 days without a reply, subject to the payment of all dues.",
+     "quote": "If a credit card has not been used for a period of more than one year, the process to close the card shall be initiated after intimating the cardholder. If no reply is received from the cardholder within a period of 30 days, the card account shall be closed by the card-issuer, subject to payment of all dues by the cardholder.",
+     "doc": "155MD",
+     "page": 12,
+     "pageEnd": 12
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can unsolicited ratings be used to compute risk weights?": {
+   "id": "v1-0907",
+   "kind": "answerable",
+   "passages": [
+    2408,
+    626,
+    2407,
+    619,
+    2405
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "As a general rule, unsolicited ratings issued by credit rating agencies cannot be considered for risk weight calculations under the Standardised Approach.",
+     "quote": "No ratings issued by the credit rating agencies on an unsolicited basis should be considered for risk weight calculation as per the Standardised Approach.",
+     "doc": "397MD7DCC951F9F014A738C60E0FBC1A73D70",
+     "page": 55,
+     "pageEnd": 55
+    },
+    {
+     "claim": "An exception allows unsolicited ratings accorded to sovereigns by certain international ECRAs to be used for risk weighting exposures to foreign sovereigns.",
+     "quote": "Provided that unsolicited ratings accorded to sovereigns by international ECRAs identified under paragraph 24(3) can be used for risk weighting purposes of exposures to foreign sovereigns.",
+     "doc": "397MD7DCC951F9F014A738C60E0FBC1A73D70",
+     "page": 55,
+     "pageEnd": 55
+    }
+   ],
+   "judged": "right",
+   "why": "General ban and foreign-sovereign exception match; exception is from Directions effective April 2027."
+  },
+  "Why does RBI run the SREP?": {
+   "id": "v1-0847",
+   "kind": "answerable",
+   "passages": [
+    723,
+    724,
+    731,
+    729,
+    364
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The Reserve Bank runs the SREP to ensure a bank has adequate capital for all its business risks and to encourage better risk management techniques.",
+     "quote": "The objective of the SREP is to ensure that a bank has adequate capital to support all the risks in its business as also to encourage it to develop and use better risk management techniques for monitoring and managing risks.",
+     "doc": "151MD",
+     "page": 246,
+     "pageEnd": 246
+    },
+    {
+     "claim": "Through the SREP, the Reserve Bank assesses a bank's overall capital adequacy by comprehensively evaluating relevant available information, and evaluates the adequacy and efficacy of the bank's ICAAP and its derived capital requirements.",
+     "quote": "Under the SREP, the Reserve Bank will assess the overall capital adequacy of a bank through a comprehensive evaluation that takes into account all relevant available information.",
+     "doc": "151MD",
+     "page": 250,
+     "pageEnd": 251
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can a bank's advertisement suggest it stands behind its group company's obligations?": {
+   "id": "v1-0612",
+   "kind": "answerable",
+   "passages": [
+    307,
+    306,
+    381,
+    2041,
+    2479
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must not publish any advertisement or enter into an agreement suggesting it is responsible for the obligations of its group entities.",
+     "quote": "A bank shall not publish any advertisement or enter into any agreement stating or suggesting or giving tacit impression that it is in any way responsible for the obligations of its group entities.",
+     "doc": "171MD",
+     "page": 21,
+     "pageEnd": 21
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Does one dormant account make all of a customer's accounts inoperative?": {
+   "id": "v1-0667",
+   "kind": "answerable",
+   "passages": [
+    1873,
+    1871,
+    1872,
+    1876,
+    1868
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The classification of an account as inoperative applies to that specific account and not to the customer as a whole, meaning multiple accounts are assessed individually.",
+     "quote": "account of the customer and not with reference to the customer. In case a customer is maintaining multiple accounts / deposits with a bank, all such accounts / deposits shall be assessed individually for the purpose of classifying them as inoperative account / unclaimed deposit, as the case may be.",
+     "doc": "170MD",
+     "page": 63,
+     "pageEnd": 63
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "What risk weight applies to the unsecured part of a bad loan if specific provisions are under 20 per cent of the outstanding?": {
+   "id": "v1-0675",
+   "kind": "answerable",
+   "passages": [
+    505,
+    499,
+    500,
+    514,
+    627
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The unsecured portion of a non-performing asset attracts a 150 per cent risk weight when specific provisions are less than 20 per cent of the outstanding amount.",
+     "quote": "150 per cent risk weight when specific provisions are less than 20 per cent of the outstanding amount of the NPA;",
+     "doc": "151MD",
+     "page": 111,
+     "pageEnd": 111
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Can a cardholder shift the billing date of a credit card?": {
+   "id": "v1-0867",
+   "kind": "answerable",
+   "passages": [
+    191,
+    190,
+    192,
+    187,
+    186
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Cardholders have the option to modify the billing cycle of their credit card at least once as per their convenience.",
+     "quote": "cardholders shall be provided option to modify the billing cycle of the credit card at least once, as per cardholders’ convenience.",
+     "doc": "155MD",
+     "page": 15,
+     "pageEnd": 15
+    },
+    {
+     "claim": "Cardholders are provided the option to choose any date as the starting or closing day of the billing cycle at least once.",
+     "quote": "provided option to choose any date as the starting or closing day of the billing cycle at least once.",
+     "doc": "155MD",
+     "page": 15,
+     "pageEnd": 16
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "Should banks run special camps for KYC refresh?": {
+   "id": "v1-0906",
+   "kind": "answerable",
+   "passages": [
+    2203,
+    14,
+    37,
+    108,
+    20
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Banks are advised to organize camps and launch intensive campaigns, including special camps, focusing on periodic updation of KYC.",
+     "quote": "The banks are advised to organize camps and launch intensive campaigns, including special camps, focusing on periodic updation of KYC",
+     "doc": "174MD",
+     "page": 20,
+     "pageEnd": 20
+    }
+   ],
+   "judged": "right",
+   "why": "Answers the question and matches the quoted passage."
+  },
+  "When can a bank use changes in 12-month default risk to judge a significant rise in credit risk?": {
+   "id": "v1-0622",
+   "kind": "answerable",
+   "passages": [
+    2478,
+    2479,
+    2611,
+    2612,
+    2498
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank may use changes in 12-month risk of default for a particular class of financial instruments or portfolio segment if the risk of default is not concentrated at a specific point of time beyond 12 months, and unless facts and circumstances indicate a lifetime assessment is necessary.",
+     "quote": "Where, for a particular class of financial instruments or portfolio segment, if risk of default is not concentrated at a specific point of time beyond 12 months, a bank may use such changes in 12 month risk of default for the purpose of assessing significant increase in credit risk, unless the facts and circumstances indicate that a lifetime assessment is necessary.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 21,
+     "pageEnd": 22
+    },
+    {
+     "claim": "Such approximation cannot be used if the contractual payment profile, residual maturity, or the nature of relevant macroeconomic or other credit-related factors suggest that the risk of default is concentrated at a point beyond 12 months.",
+     "quote": "However, such approximation shall not be used where the contractual payment profile, residual maturity, or the nature of relevant macroeconomic or other credit-related factors suggest that the risk of default is concentrated at a point beyond 12 months.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 21,
+     "pageEnd": 22
+    }
+   ],
+   "judged": "right",
+   "why": "Both the 12-month approximation and its limits match para 27"
+  },
+  "Why must card issuers keep internal records?": {
+   "id": "v1-0757",
+   "kind": "answerable",
+   "passages": [
+    226,
+    225,
+    205,
+    204,
+    187
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Card-issuers must keep internal records to enable operations to be traced and errors to be rectified.",
+     "quote": "Card-issuers shall keep internal records to enable operations to be traced and errors to be rectified",
+     "doc": "155MD",
+     "page": 24,
+     "pageEnd": 24
+    }
+   ],
+   "judged": "right",
+   "why": "Purpose of records matches para 64"
+  },
+  "Can bank counters sell lottery tickets?": {
+   "id": "v1-0776",
+   "kind": "answerable",
+   "passages": [
+    2220,
+    2219,
+    2217,
+    2169,
+    2097
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must not associate itself directly or indirectly with lottery schemes of any description.",
+     "quote": "A bank shall not associate itself directly or indirectly with lottery schemes of organisations of any description.",
+     "doc": "174MD",
+     "page": 26,
+     "pageEnd": 26
+    },
+    {
+     "claim": "The sale of lottery tickets on bank counters is prohibited because it can lead to abuse and public complaints.",
+     "quote": "sale of lottery tickets on bank counters could be open to abuse and avoidable complaints from members of public.",
+     "doc": "174MD",
+     "page": 26,
+     "pageEnd": 27
+    }
+   ],
+   "judged": "right",
+   "why": "Para 55 bars lottery association; explanation covers counters"
+  },
+  "On what should loan repayment schedules be based?": {
+   "id": "v1-0720",
+   "kind": "answerable",
+   "passages": [
+    2464,
+    2006,
+    2463,
+    2465,
+    1130
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must ensure that realistic repayment schedules are fixed based on the borrower's cash flows while granting credit facilities.",
+     "quote": "realistic repayment schedules are fixed on the basis of borrower’s cash flows",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 17,
+     "pageEnd": 17
+    }
+   ],
+   "judged": "right",
+   "why": "Matches para 12, borrower's cash flows"
+  },
+  "Who has to chair the nomination and remuneration committee meetings?": {
+   "id": "v1-0516",
+   "kind": "answerable",
+   "passages": [
+    972,
+    1040,
+    974,
+    994,
+    962
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The meetings of the Nomination and Remuneration Committee must be chaired by an independent director.",
+     "quote": "The meetings of the NRC shall be chaired by an independent director.",
+     "doc": "149MD",
+     "page": 11,
+     "pageEnd": 11
+    }
+   ],
+   "judged": "right",
+   "why": "Para 22(5); applied to private banks by para 58"
+  },
+  "If I never activate my new credit card, what does the issuer have to do after 30 days?": {
+   "id": "v1-0791",
+   "kind": "answerable",
+   "passages": [
+    168,
+    179,
+    169,
+    187,
+    178
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "If a credit card has not been activated by the customer for more than 30 days from the issuance date, card-issuers must seek OTP-based consent for activation.",
+     "quote": "Card-issuers shall seek One Time Password (OTP) based consent from the cardholder for activating a credit card, if the same has not been activated by the customer for more than 30 days from the date of issuance.",
+     "doc": "155MD",
+     "page": 7,
+     "pageEnd": 8
+    },
+    {
+     "claim": "If no consent is received for activating the card, the issuer must close the credit card account without any cost within seven working days from the confirmation date.",
+     "quote": "If no consent is received for activating the card, card-issuers shall close the credit card account without any cost to the customer within seven working days from date of seeking confirmation from the customer.",
+     "doc": "155MD",
+     "page": 7,
+     "pageEnd": 8
+    }
+   ],
+   "judged": "right",
+   "why": "OTP consent, then free closure in seven working days"
+  },
+  "Can the limit on a term loan be replenished after repayment?": {
+   "id": "v1-0315",
+   "kind": "answerable",
+   "passages": [
+    2452,
+    427,
+    2015,
+    2037,
+    2016
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Once a term loan is disbursed, the sanctioned limit cannot be restored or replenished upon repayment of a whole or part of the principal amount.",
+     "quote": "Once disbursed, the sanctioned limit cannot be restored/ replenished upon repayment of a whole or part of the principal amount.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 8,
+     "pageEnd": 9
+    }
+   ],
+   "judged": "right",
+   "why": "Matches term loan definition"
+  },
+  "How much of savings and current deposits is treated as volatile in the liquidity statement?": {
+   "id": "v1-0834",
+   "kind": "answerable",
+   "passages": [
+    1470,
+    1174,
+    1175,
+    1476,
+    1189
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Savings Bank deposits are treated as 10 per cent volatile.",
+     "quote": "Savings Bank (10 per cent) and Current (15 per cent) Deposits are generally withdrawable on demand. This portion may be treated as volatile.",
+     "doc": "163MD",
+     "page": 163,
+     "pageEnd": 164
+    },
+    {
+     "claim": "Current deposits are treated as 15 per cent volatile.",
+     "quote": "Savings Bank (10 per cent) and Current (15 per cent) Deposits are generally withdrawable on demand. This portion may be treated as volatile.",
+     "doc": "163MD",
+     "page": 163,
+     "pageEnd": 164
+    }
+   ],
+   "judged": "right",
+   "why": "10% savings, 15% current, as in Annex V"
+  },
+  "What extra provision applies under the simplified method for small borrowers with unhedged currency exposure?": {
+   "id": "v1-0410",
+   "kind": "answerable",
+   "passages": [
+    1135,
+    2381,
+    1105,
+    2582,
+    2328
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For smaller entities with foreign currency exposures that cannot provide UFCE information, banks can use an alternative method applying an incremental provisioning of 10 bps over standard asset provisioning.",
+     "quote": "Under this alternative method, a bank shall apply an incremental provisioning of 10 bps over and above extant standard asset provisioning instead of computing incremental capital and provisioning requirements as provided in paragraphs 58(1) to 58(5).",
+     "doc": "157MD",
+     "page": 29,
+     "pageEnd": 30
+    }
+   ],
+   "judged": "right",
+   "why": "10 bps alternative method, para 58(7)"
+  },
+  "Why do stress scenarios lean on expert judgment rather than statistics alone?": {
+   "id": "v1-0888",
+   "kind": "answerable",
+   "passages": [
+    916,
+    917,
+    896,
+    1201,
+    909
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Expert judgment is critical in defining forward-looking scenarios because statistical relationships used to derive probabilities tend to break down during stressed conditions.",
+     "quote": "as the statistical relationships used to derive the probability tend to break down in stressed conditions, giving appropriate weight to expert judgment in defining relevant scenarios with a forward-looking perspective thus becomes critical",
+     "doc": "151MD",
+     "page": 397,
+     "pageEnd": 397
+    }
+   ],
+   "judged": "right",
+   "why": "Matches Annex IV para 41"
+  },
+  "Who must be on a branch level customer service committee?": {
+   "id": "v1-0881",
+   "kind": "answerable",
+   "passages": [
+    1698,
+    1699,
+    1697,
+    1696,
+    1695
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A branch level customer service committee must include customers, and senior citizens must be included among them.",
+     "quote": "A bank shall establish Customer Service Committees at branch level, which shall also include their customers. Senior citizens, an important constituent in banks, shall be included therein.",
+     "doc": "170MD",
+     "page": 13,
+     "pageEnd": 14
+    }
+   ],
+   "judged": "right",
+   "why": "Customers including senior citizens, para 18"
+  },
+  "Currency mismatch haircut for collateral?": {
+   "id": "v1-0759",
+   "kind": "answerable",
+   "passages": [
+    651,
+    661,
+    2418,
+    660,
+    650
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "When there is a mismatch between the collateral currency and the settlement currency, the haircut for currency risk (Hfx) shall be applied.",
+     "quote": "The haircut for currency risk (Hfx) shall be applied when there is a mismatch between the collateral currency and the settlement currency.",
+     "doc": "151MD",
+     "page": 201,
+     "pageEnd": 201
+    }
+   ],
+   "judged": "partly",
+   "why": "Says a haircut applies but never gives the figure, eight per cent (151MD p.195)"
+  },
+  "Can a bank call a Tier 2 or AT1 instrument if it plans to replace it with one at a higher credit spread?": {
+   "id": "v1-0794",
+   "kind": "answerable",
+   "passages": [
+    391,
+    399,
+    425,
+    400,
+    394
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank may not be permitted to call an AT1 or Tier 2 instrument if it intends to replace it with an instrument issued at a higher credit spread.",
+     "quote": "Therefore, a bank may not be permitted to call an instrument if the bank intends to replace it with an instrument issued at a higher credit spread. This is applicable in cases of all AT1 and Tier 2 instruments",
+     "doc": "151MD",
+     "page": 25,
+     "pageEnd": 26
+    }
+   ],
+   "judged": "right",
+   "why": "Matches explanation for AT1 and Tier 2 calls"
+  },
+  "How may large borrowers repay a working capital loan?": {
+   "id": "v1-0408",
+   "kind": "answerable",
+   "passages": [
+    1130,
+    1129,
+    446,
+    2365,
+    1568
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Banks, consortia, or syndicates have the discretion to stipulate that Working Capital Loans are repaid either in instalments or through a bullet repayment.",
+     "quote": "Banks / consortia / syndicates will have the discretion to stipulate repayment of the WCLs in instalments or by way of a 'bullet' repayment",
+     "doc": "157MD",
+     "page": 46,
+     "pageEnd": 47
+    }
+   ],
+   "judged": "right",
+   "why": "Instalments or bullet at lenders' discretion"
+  },
+  "Which circular communicated the repeal of the earlier governance instructions for commercial banks, and when was it dated?": {
+   "id": "v1-0771",
+   "kind": "answerable",
+   "passages": [
+    2098,
+    1032,
+    109,
+    1435,
+    1131
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The repeal of existing directions, instructions, and guidelines relating to governance for commercial banks was communicated via circular DOR.RRC.REC.302/33-01-010/2025-26 dated November 28, 2025.",
+     "quote": "governance as applicable to commercial banks stand repealed, as communicated vide circular DOR.RRC.REC.302/33-01-010/2025-26 dated November 28, 2025.",
+     "doc": "149MD",
+     "page": 43,
+     "pageEnd": 43
+    }
+   ],
+   "judged": "right",
+   "why": "Circular number and date match para 73"
+  },
+  "Which rules apply for KYC when opening a deposit account?": {
+   "id": "v1-0430",
+   "kind": "answerable",
+   "passages": [
+    1835,
+    1836,
+    1868,
+    24,
+    43
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must follow Reserve Bank's instructions on KYC and AML prescribed in the Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025 when opening and operating deposit accounts.",
+     "quote": "A bank shall be guided by Reserve Bank’s instructions on KYC / AML for opening and operation of accounts as prescribed in the Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025.",
+     "doc": "170MD",
+     "page": 53,
+     "pageEnd": 53
+    }
+   ],
+   "judged": "right",
+   "why": "Points to the KYC Directions, para 157"
+  },
+  "Is a succession certificate or indemnity bond needed from the nominee to clear a dead hirer's locker?": {
+   "id": "v1-0686",
+   "kind": "answerable",
+   "passages": [
+    1964,
+    1965,
+    1967,
+    1957,
+    1962
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Production of legal documents like a Succession Certificate or a Bond of indemnity from the nominee is not required unless there is a discrepancy in the nomination.",
+     "quote": "Production of legal documents, viz., Succession Certificate, Letter of Administration, Probate of Will, etc., or Bond of indemnity from the nominee(s)/ survivor(s) shall not be required unless there is any discrepancy in nomination.",
+     "doc": "170MD",
+     "page": 87,
+     "pageEnd": 87
+    }
+   ],
+   "judged": "right",
+   "why": "Para 306, with the discrepancy exception"
+  },
+  "Risk weight on claims against core investment companies, rated or unrated?": {
+   "id": "v1-0923",
+   "kind": "answerable",
+   "passages": [
+    483,
+    481,
+    620,
+    619,
+    621
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Exposures to core investment companies, whether rated or unrated, must be risk-weighted at 100 per cent.",
+     "quote": "Exposures to CICs, rated as well as unrated, shall be risk-weighted at 100 per cent.",
+     "doc": "151MD",
+     "page": 104,
+     "pageEnd": 105
+    }
+   ],
+   "judged": "right",
+   "why": "100 per cent, para 47"
+  },
+  "What haircut does a currency mismatch between a guarantee and the loan attract under supervisory haircuts?": {
+   "id": "v1-0760",
+   "kind": "answerable",
+   "passages": [
+    661,
+    2418,
+    646,
+    660,
+    651
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank using supervisory haircuts must apply a haircut of eight per cent for a currency mismatch.",
+     "quote": "A bank using the supervisory haircuts shall apply a haircut of eight per cent for currency mismatch.",
+     "doc": "151MD",
+     "page": 205,
+     "pageEnd": 206
+    }
+   ],
+   "judged": "right",
+   "why": "Eight per cent, para 174 now in force"
+  },
+  "Which preference shares count as additional tier 1 capital?": {
+   "id": "v1-0911",
+   "kind": "answerable",
+   "passages": [
+    387,
+    859,
+    860,
+    865,
+    862
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Additional tier 1 capital includes Perpetual Non-Cumulative Preference Shares that comply with regulatory requirements specified in paragraphs 19 and 26.",
+     "quote": "Perpetual Non-Cumulative Preference Shares (PNCPS), which comply with the regulatory requirements as specified in paragraph 19 and paragraph 26",
+     "doc": "151MD",
+     "page": 23,
+     "pageEnd": 24
+    }
+   ],
+   "judged": "right",
+   "why": "PNCPS meeting requirements, para 16"
+  },
+  "Why doesn't the net stable funding ratio require unencumbered high-quality assets to be fully covered by stable funding?": {
+   "id": "v1-0360",
+   "kind": "answerable",
+   "passages": [
+    1363,
+    1350,
+    1362,
+    1364,
+    1373
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Unencumbered, high-quality assets are not required to be fully financed with stable funding because they can be securitised, traded, sold, or used as collateral to secure additional funding.",
+     "quote": "NSFR assumes that unencumbered, high-quality assets that can be securitised or traded, and thus can be readily used as collateral to secure additional funding or sold in the market, are not required to be fully financed with stable funding.",
+     "doc": "163MD",
+     "page": 80,
+     "pageEnd": 80
+    }
+   ],
+   "judged": "right",
+   "why": "Reason matches para 217(4)"
+  },
+  "Can a parent's borrowings be shown as equity in a project subsidiary during loan appraisal?": {
+   "id": "v1-0701",
+   "kind": "answerable",
+   "passages": [
+    1075,
+    435,
+    1074,
+    436,
+    1989
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A lender must ensure during credit appraisal that the debt of a parent company is not infused as the equity capital of its subsidiary or Special Purpose Vehicle.",
+     "quote": "Therefore, a lender shall ensure at the time of credit appraisal that debt of the parent company is not infused as equity capital of the subsidiary / Special Purpose Vehicle (SPV).",
+     "doc": "157MD",
+     "page": 11,
+     "pageEnd": 11
+    }
+   ],
+   "judged": "right",
+   "why": "Matches para 9"
+  },
+  "Do foreign bank branches submit the currency-wise liquidity coverage statement?": {
+   "id": "v1-0872",
+   "kind": "answerable",
+   "passages": [
+    1348,
+    1347,
+    1209,
+    1430,
+    1179
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Branches of a foreign bank are not required to submit the statement on LCR by significant currency (BLR-4) because they do not hold any foreign currency HQLA.",
+     "quote": "As branches of a foreign bank do not hold any foreign currency HQLA, BLR-4 shall not be required to be submitted by such bank.",
+     "doc": "163MD",
+     "page": 77,
+     "pageEnd": 77
+    }
+   ],
+   "judged": "right",
+   "why": "BLR-4 not required, para 201"
+  },
+  "Which tables give the risk weights for personal loans against property when repayment depends on rent or sale of that property?": {
+   "id": "v1-0898",
+   "kind": "answerable",
+   "passages": [
+    2372,
+    2371,
+    491,
+    2367,
+    2373
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Personal loans where repayment depends on rent, lease, or prospective sale of the underlying property are assigned risk weights according to Tables 13, 15, or 17.",
+     "quote": "In cases where repayment of such personal loans would depend on rent / lease / prospective sale of the underlying property, RWs would be as per Tables 13, 15 or 17, as the case may be.",
+     "doc": "397MD7DCC951F9F014A738C60E0FBC1A73D70",
+     "page": 34,
+     "pageEnd": 35
+    }
+   ],
+   "judged": "right",
+   "why": "Tables 13, 15 or 17, as in the source"
+  },
+  "At what exposure level must a bank do its own country risk rating?": {
+   "id": "v1-0500",
+   "kind": "answerable",
+   "passages": [
+    1097,
+    1101,
+    1096,
+    1098,
+    2399
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank is required to undertake an internal assessment of country risk rating only for a country where its net funded exposure is one percent or more of its total assets.",
+     "quote": "only in respect of the country, where a bank’s net funded exposure is one per cent or more of its total assets, the bank is required to undertake internal assessment of country risk rating",
+     "doc": "157MD",
+     "page": 25,
+     "pageEnd": 25
+    }
+   ],
+   "judged": "right",
+   "why": "One per cent of total assets, para 49"
+  },
+  "Can a bank also claim credit risk mitigation when the external rating already reflects the credit enhancement?": {
+   "id": "v1-0633",
+   "kind": "answerable",
+   "passages": [
+    629,
+    590,
+    2411,
+    608,
+    1596
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "No recognition of credit risk mitigation techniques is permitted if the credit enhancement is already reflected in the issue specific rating.",
+     "quote": "With a view to avoiding any double counting of credit enhancement factors, no recognition of credit risk mitigation techniques shall be taken into account if the credit enhancement is already reflected in the issue specific rating accorded by a chosen credit rating agency relied upon by the bank.",
+     "doc": "151MD",
+     "page": 183,
+     "pageEnd": 184
+    }
+   ],
+   "judged": "right",
+   "why": "No double counting, para on issue ratings"
+  },
+  "What happened to the earlier governance instructions for commercial banks once the new directions were issued?": {
+   "id": "v1-0535",
+   "kind": "answerable",
+   "passages": [
+    1033,
+    956,
+    1032,
+    261,
+    1893
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "With the issue of the new Directions, all existing governance directions, instructions, and guidelines for commercial banks stand repealed.",
+     "quote": "With the issue of these Directions, the existing Directions, instructions, and guidelines relating to governance as applicable to commercial banks stand repealed",
+     "doc": "149MD",
+     "page": 43,
+     "pageEnd": 43
+    }
+   ],
+   "judged": "right",
+   "why": "Repealed, para 73"
+  },
+  "Cap on Level 2 assets in the high quality liquid stock?": {
+   "id": "v1-0597",
+   "kind": "answerable",
+   "passages": [
+    1297,
+    1253,
+    1291,
+    1278,
+    1290
+   ],
+   "status": "withheld"
+  },
+  "Who must certify the gap assessment report when a bank applies for approval to start online transactions?": {
+   "id": "v1-0652",
+   "kind": "answerable",
+   "passages": [
+    2315,
+    1403,
+    2314,
+    1976,
+    53
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The Gap Assessment and Internal Controls Adequacy report required for transactional banking facility approval must be certified by third-party CERT-In empaneled auditors.",
+     "quote": "The report shall be certified by (third party) CERT-In empaneled auditor(s).",
+     "doc": "380MD",
+     "page": 4,
+     "pageEnd": 5
+    }
+   ],
+   "judged": "right",
+   "why": "Third-party CERT-In empanelled auditor, para 7.1(e)"
+  },
+  "Who must approve the internal capital adequacy document before it goes to RBI?": {
+   "id": "v1-0770",
+   "kind": "answerable",
+   "passages": [
+    371,
+    723,
+    364,
+    778,
+    728
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The ICAAP document submitted to the Reserve Bank must be formally approved by the bank's Board of Directors.",
+     "quote": "The ICAAP document submitted to the Reserve Bank shall be formally approved by a bank’s Board.",
+     "doc": "151MD",
+     "page": 295,
+     "pageEnd": 297
+    }
+   ],
+   "judged": "right",
+   "why": "Board approval, para 238"
+  },
+  "How is an A2+ short-term rating risk weighted?": {
+   "id": "v1-0656",
+   "kind": "answerable",
+   "passages": [
+    624,
+    577,
+    2406,
+    622,
+    2405
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "When a '+' or '-' notation is attached to the rating, the corresponding main rating category risk weight should be used for A2 and below, assigning a 50 per cent risk weight for A2+ or A2-.",
+     "quote": "Where ‘+’ or ‘-’ notation is attached to the rating, the corresponding main rating category risk weight should be used for A2 and below, unless specified otherwise. For example, A2+ or A2- would be considered to be in the A2 rating category and assigned 50 per cent risk weight.",
+     "doc": "151MD",
+     "page": 181,
+     "pageEnd": 181
+    }
+   ],
+   "judged": "right",
+   "why": "A2 category, 50 per cent, para 148"
+  },
+  "Does repeal of the old directions wipe out penalties already incurred under them?": {
+   "id": "v1-0425",
+   "kind": "answerable",
+   "passages": [
+    1436,
+    1132,
+    256,
+    2229,
+    2322
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The repeal of the directions does not prejudicially affect any penalty, forfeiture, or punishment incurred in respect of any contravention committed thereunder.",
+     "quote": "the repeal of these Directions, instructions, or guidelines shall not in any way prejudicially affect: (1) any right, obligation or liability acquired, accrued, or incurred thereunder; (2) any, penalty, forfeiture, or punishment incurred in respect of any contravention committed thereunder",
+     "doc": "163MD",
+     "page": 105,
+     "pageEnd": 105
+    }
+   ],
+   "judged": "right",
+   "why": "Penalties preserved, para 288"
+  },
+  "Must SMS-based mobile banking work for customers of every telecom operator?": {
+   "id": "v1-0471",
+   "kind": "answerable",
+   "passages": [
+    2319,
+    2320,
+    58,
+    2313,
+    60
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Banks offering mobile banking services through methods other than mobile applications must ensure network independence so that customers can use the service across any mobile network operator.",
+     "quote": "Banks offering mobile banking service (other than through mobile applications) must ensure that customers across mobile network operators can avail of the service, i.e., the service shall be network independent.",
+     "doc": "380MD",
+     "page": 7,
+     "pageEnd": 8
+    }
+   ],
+   "judged": "right",
+   "why": "Network independence, para 10.6"
+  },
+  "Which date counts as initial recognition for undrawn loan commitments under the ECL framework?": {
+   "id": "v1-0748",
+   "kind": "answerable",
+   "passages": [
+    2475,
+    2474,
+    2469,
+    2497,
+    2477
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "For loan commitments including undrawn commitments and off-balance sheet exposures, the date on which the bank becomes a party to the irrevocable commitment or obligation is deemed the date of initial recognition for the ECL framework.",
+     "quote": "the date on which the bank becomes a party to the irrevocable commitment or obligation shall be deemed to be the date of initial recognition for the purposes of application of ECL Framework",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 20,
+     "pageEnd": 21
+    }
+   ],
+   "judged": "right",
+   "why": "Date of becoming party to irrevocable commitment, para 23"
+  },
+  "Who is liable for dues on an add-on credit card?": {
+   "id": "v1-0792",
+   "kind": "answerable",
+   "passages": [
+    177,
+    195,
+    189,
+    159,
+    161
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The liability for dues on an add-on credit card rests solely with the principal cardholder and not with the add-on cardholders.",
+     "quote": "The liability for dues shall rest solely with the principal cardholder and not with the add-on cardholders.",
+     "doc": "155MD",
+     "page": 11,
+     "pageEnd": 11
+    }
+   ],
+   "judged": "right",
+   "why": "Principal cardholder solely, para 18"
+  },
+  "Does a bank need an approved list of valuers?": {
+   "id": "v1-0365",
+   "kind": "answerable",
+   "passages": [
+    1118,
+    1116,
+    1119,
+    1072,
+    1492
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must maintain a register or record containing an approved list of professional valuers.",
+     "quote": "A bank shall have a procedure for empanelment of professional valuers and maintain a register / record of 'approved list of valuers'.",
+     "doc": "157MD",
+     "page": 36,
+     "pageEnd": 36
+    }
+   ],
+   "judged": "right",
+   "why": "Approved list and register required, para 72"
+  },
+  "Where must banks log cases where e-KYC could not be done for an infirm subsidy beneficiary?": {
+   "id": "v1-0407",
+   "kind": "answerable",
+   "passages": [
+    31,
+    99,
+    32,
+    1801,
+    2203
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "Banks must record cases of exception handling for subsidy beneficiaries unable to undergo e-KYC in a centralised exception database.",
+     "quote": "The bank shall ensure to duly record the cases of exception handling in a centralised exception database.",
+     "doc": "rbi_cb_kyc_directions_2025",
+     "page": 26,
+     "pageEnd": 26
+    }
+   ],
+   "judged": "right",
+   "why": "Centralised exception database, as in the source"
+  },
+  "What makes an IT outsourcing deal count as material?": {
+   "id": "v1-0763",
+   "kind": "answerable",
+   "passages": [
+    273,
+    314,
+    271,
+    318,
+    348
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "An IT outsourcing arrangement is considered a material outsourcing of IT services if its disruption or compromise could significantly impact the bank's business operations.",
+     "quote": "‘Material Outsourcing of IT Services’ are those which: (i) if disrupted or compromised shall have the potential to significantly impact the bank’s business operations;",
+     "doc": "171MD",
+     "page": 24,
+     "pageEnd": 25
+    },
+    {
+     "claim": "Material outsourcing of IT services also includes deals that may materially impact customers if unauthorized access, loss, or theft of customer information occurs.",
+     "quote": "or (ii) may have material impact on the bank’s customers in the event of any unauthorised access, loss, or theft of customer information;",
+     "doc": "171MD",
+     "page": 24,
+     "pageEnd": 25
+    }
+   ],
+   "judged": "right",
+   "why": "Both limbs of the definition given"
+  },
+  "Within how many days must the audit report for a new digital channel go to RBI?": {
+   "id": "v1-0630",
+   "kind": "answerable",
+   "passages": [
+    2316,
+    2315,
+    2068,
+    2319,
+    2314
+   ],
+   "status": "withheld"
+  },
+  "Can a bank stop a dissatisfied depositor from moving to another bank?": {
+   "id": "v1-0550",
+   "kind": "answerable",
+   "passages": [
+    1723,
+    1851,
+    1856,
+    1855,
+    1954
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must ensure depositors dissatisfied with customer service have the facility to switch banks, and thwarting such switches invites adverse action.",
+     "quote": "A bank shall ensure that depositors dissatisfied with customer service have the facility to switch banks. Thwarting depositors from such switches would invite adverse action.",
+     "doc": "170MD",
+     "page": 20,
+     "pageEnd": 21
+    }
+   ],
+   "judged": "right",
+   "why": "Switching must be allowed; thwarting invites action"
+  },
+  "Does one party failing to enforce an obligation in the director's covenant amount to waiver?": {
+   "id": "v1-0556",
+   "kind": "answerable",
+   "passages": [
+    1051,
+    1050,
+    979,
+    977,
+    978
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The failure of either party to perform or comply with an obligation or duty is not deemed to be a waiver.",
+     "quote": "The failure on the part of either party hereto to perform, discharge, observe or comply with any obligation or duty shall not be deemed to be a waiver thereof",
+     "doc": "149MD",
+     "page": 57,
+     "pageEnd": 57
+    }
+   ],
+   "judged": "right",
+   "why": "Failure is not a waiver, covenant clause 7"
+  },
+  "If an issuer's long-term rating carries 150 per cent, what do its unrated short-term exposures get?": {
+   "id": "v1-0746",
+   "kind": "answerable",
+   "passages": [
+    621,
+    622,
+    618,
+    619,
+    2410
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "All unrated claims on the counterparty, including short-term ones, receive a 150 per cent risk weight if the issuer has a long-term rating warranting 150 per cent, unless recognized credit risk mitigation techniques are used.",
+     "quote": "If an issuer has a long-term exposure with an external long-term rating that warrants a risk weight of 150 per cent, all unrated claims on the same counter- party, whether short-term or long-term, shall also receive a 150 per cent risk weight, unless the bank uses recognised credit risk mitigation techniques for such claims.",
+     "doc": "151MD",
+     "page": 179,
+     "pageEnd": 180
+    }
+   ],
+   "judged": "right",
+   "why": "150 per cent, with the CRM exception, para 143"
+  },
+  "How often is the register of material outsourcing put before the Board?": {
+   "id": "v1-0328",
+   "kind": "answerable",
+   "passages": [
+    297,
+    318,
+    271,
+    270,
+    280
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The records of all material outsourcing must be updated promptly, and half-yearly reviews must be placed before the Board.",
+     "quote": "The records shall be updated promptly, and half-yearly reviews shall be placed before the Board.",
+     "doc": "171MD",
+     "page": 18,
+     "pageEnd": 18
+    }
+   ],
+   "judged": "right",
+   "why": "Half-yearly, para 36"
+  },
+  "Can land and buildings be counted as collateral when working out the secured part of an NPA for capital purposes?": {
+   "id": "v1-0325",
+   "kind": "answerable",
+   "passages": [
+    502,
+    501,
+    2374,
+    1315,
+    1325
+   ],
+   "status": "withheld"
+  },
+  "When must a bank frame a policy on country risk?": {
+   "id": "v1-0731",
+   "kind": "answerable",
+   "passages": [
+    1093,
+    1092,
+    1091,
+    1094,
+    1096
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must formulate a Country Risk Management policy for dealing with country risk problems when its net funded exposure to a country is one per cent or more of its total assets.",
+     "quote": "only in respect of the country, where a bank’s net funded exposure is one per cent or more of its total assets, the bank is required to formulate the Country Risk Management policy for dealing with the country risk problems.",
+     "doc": "157MD",
+     "page": 23,
+     "pageEnd": 23
+    }
+   ],
+   "judged": "right",
+   "why": "One per cent of total assets, para 45"
+  },
+  "Does a bank need a Board policy on donations?": {
+   "id": "v1-0724",
+   "kind": "answerable",
+   "passages": [
+    2213,
+    2171,
+    2214,
+    1685,
+    1907
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank must have a Board-approved policy relating to the making of donations.",
+     "quote": "A bank shall have separate Board-approved policies relating to the following areas, as applicable: (1) making of donations",
+     "doc": "174MD",
+     "page": 6,
+     "pageEnd": 7
+    }
+   ],
+   "judged": "right",
+   "why": "Board-approved donations policy, para 7"
+  },
+  "After a borrower defaults, how many days does a bank get to lodge a claim under a credit guarantee scheme?": {
+   "id": "v1-0710",
+   "kind": "answerable",
+   "passages": [
+    2343,
+    464,
+    2187,
+    1520,
+    2037
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank is permitted to lodge a claim under the scheme within sixty days from the date of default.",
+     "quote": "the lodgment shall be permitted within sixty days from the date of default.",
+     "doc": "151MD",
+     "page": 96,
+     "pageEnd": 97
+    }
+   ],
+   "judged": "partly",
+   "why": "60 days is a condition newer guarantee schemes must meet for zero risk weight (para 34(iv)), not a general claim deadline for banks"
+  },
+  "If a person holds funds belonging to a designated terror entity, whom should they tell first?": {
+   "id": "v1-0353",
+   "kind": "answerable",
+   "passages": [
+    145,
+    125,
+    142,
+    120,
+    150
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "All natural and legal persons holding funds or assets of designated persons and entities must inform the State Nodal officer without delay.",
+     "quote": "All Natural and legal persons holding any funds or other assets of designated persons and entities, shall, without delay and without prior notice, freeze any transaction in relation to such funds or assets and shall immediately inform the State Nodal officer",
+     "doc": "rbi_cb_kyc_directions_2025",
+     "page": 96,
+     "pageEnd": 97
+    }
+   ],
+   "judged": "wrong",
+   "why": "Uses the proliferation (WMD) order's State Nodal Officer; for terror entities the UAPA order says inform the nearest police station (KYC p.83)"
+  },
+  "Do supervisors get NPA test environment access?": {
+   "id": "v1-0448",
+   "kind": "answerable",
+   "passages": [
+    2622,
+    2621,
+    2619,
+    2620,
+    2455
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The bank's existing test environment for the solution, complete with dummy data and functional logic, must be made accessible to supervisors during their onsite visits.",
+     "quote": "The existing test environment in the bank with dummy data and functional logic similar to that of the product environment of the solution shall be made available to the supervisors during their onsite supervisory visit(s) as per the requirements.",
+     "doc": "MD39857992A3DBE7946619F0F76DF81E472CF",
+     "page": 66,
+     "pageEnd": 67
+    }
+   ],
+   "judged": "right",
+   "why": "Test environment available at onsite visits"
+  },
+  "What should a service provider be able to do with the bank's data and assets when the outsourcing contract ends or things go wrong?": {
+   "id": "v1-0784",
+   "kind": "answerable",
+   "passages": [
+    345,
+    346,
+    327,
+    344,
+    326
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "The outsourcing agreement must include clauses for the safe removal or destruction of data, hardware, and all digital and physical records.",
+     "quote": "safe removal or destruction of data, hardware and all records (digital and physical), as applicable.",
+     "doc": "171MD",
+     "page": 34,
+     "pageEnd": 35
+    },
+    {
+     "claim": "The service provider is prohibited from erasing, purging, revoking, altering, or changing any data during the transition period unless specifically advised by the regulator or the bank.",
+     "quote": "service provider is prohibited from erasing, purging, revoking, altering, or changing any data during the transition period, unless specifically advised by the regulator or the concerned bank.",
+     "doc": "171MD",
+     "page": 35,
+     "pageEnd": 35
+    },
+    {
+     "claim": "The service provider must be legally obliged to cooperate fully with the bank and any new service provider to ensure a smooth transition.",
+     "quote": "A service provider shall be legally obliged to cooperate fully with both the bank and its new service provider(s) to ensure there is a smooth transition.",
+     "doc": "171MD",
+     "page": 35,
+     "pageEnd": 35
+    }
+   ],
+   "judged": "partly",
+   "why": "Gives contract clauses on removal or destruction but misses that the provider must be able to isolate the bank's data and assets (171MD para 42)"
+  },
+  "What is the point of making banks build a countercyclical capital buffer when credit is booming?": {
+   "id": "v1-0415",
+   "kind": "answerable",
+   "passages": [
+    813,
+    803,
+    806,
+    805,
+    818
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "It requires a bank to build up a capital buffer in good times so that it can be used to maintain the flow of credit to the real sector during difficult times.",
+     "quote": "it requires a bank to build up a buffer of capital in good times which may be used to maintain flow of credit to the real sector in difficult times",
+     "doc": "151MD",
+     "page": 322,
+     "pageEnd": 322
+    },
+    {
+     "claim": "It achieves the macro-prudential goal of preventing the banking sector from lending indiscriminately during periods of excess credit growth associated with system-wide risk.",
+     "quote": "it achieves the broader macro-prudential goal of restricting the banking sector from indiscriminate lending in the periods of excess credit growth that have often been associated with the building up of system-wide risk",
+     "doc": "151MD",
+     "page": 322,
+     "pageEnd": 322
+    }
+   ],
+   "judged": "right",
+   "why": "Both aims of the CCCB, para 258"
+  },
+  "How long must logs of manual NPA classification overrides be kept?": {
+   "id": "v1-0484",
+   "kind": "answerable",
+   "passages": [
+    2617,
+    2618,
+    2616,
+    2621,
+    1604
+   ],
+   "status": "withheld"
+  },
+  "For how long can provisions be held frozen once a creditors-approved insolvency plan is submitted for approval?": {
+   "id": "v1-0745",
+   "kind": "answerable",
+   "passages": [
+    1549,
+    1550,
+    1552,
+    149,
+    1531
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A bank may keep the provisions held frozen for a period of six months from the date of submission of the plan or up to ninety days from the date of approval, whichever is earlier.",
+     "quote": "a bank may keep the provisions held as on the date of such submission of RP frozen for a period of six months from the date of submission of the plan or up to ninety days from the date of approval of the resolution plan by the Adjudicating Authority in terms of section 31 (1) of the Insolvency and Bankruptcy Code, 2016, whichever is earlier.",
+     "doc": "165MD",
+     "page": 25,
+     "pageEnd": 25
+    }
+   ],
+   "judged": "right",
+   "why": "Six months or ninety days, whichever is earlier, para 69"
+  },
+  "Which languages may a customer use when writing a cheque?": {
+   "id": "v1-0775",
+   "kind": "answerable",
+   "passages": [
+    1817,
+    1816,
+    1796,
+    9,
+    236
+   ],
+   "status": "answered",
+   "claims": [
+    {
+     "claim": "A customer can write cheques in Hindi, English, or the concerned regional language.",
+     "quote": "The customer may, however, write cheques in Hindi, English or in the concerned regional language.",
+     "doc": "170MD",
+     "page": 48,
+     "pageEnd": 49
+    }
+   ],
+   "judged": "right",
+   "why": "Matches para 136 word for word."
+  }
+ },
+ "summary": {
+  "trick": {
+   "reached": 38,
+   "total": 189,
+   "no_answer": 37,
+   "answered": 1
+  },
+  "answerable": {
+   "asked": 62,
+   "passed": 511,
+   "answered": 58,
+   "withheld": 4,
+   "sample": [
+    "v1-0784",
+    "v1-0622",
+    "v1-0757",
+    "v1-0776",
+    "v1-0612",
+    "v1-0667",
+    "v1-0720",
+    "v1-0516",
+    "v1-0791",
+    "v1-0610",
+    "v1-0315",
+    "v1-0834",
+    "v1-0410",
+    "v1-0858",
+    "v1-0888",
+    "v1-0881",
+    "v1-0674",
+    "v1-0759",
+    "v1-0794",
+    "v1-0408",
+    "v1-0771",
+    "v1-0430",
+    "v1-0686",
+    "v1-0923",
+    "v1-0760",
+    "v1-0911",
+    "v1-0360",
+    "v1-0701",
+    "v1-0872",
+    "v1-0898",
+    "v1-0500",
+    "v1-0673",
+    "v1-0633",
+    "v1-0535",
+    "v1-0842",
+    "v1-0597",
+    "v1-0652",
+    "v1-0770",
+    "v1-0415",
+    "v1-0656",
+    "v1-0425",
+    "v1-0471",
+    "v1-0846",
+    "v1-0748",
+    "v1-0792",
+    "v1-0365",
+    "v1-0484",
+    "v1-0775",
+    "v1-0407",
+    "v1-0763",
+    "v1-0630",
+    "v1-0745",
+    "v1-0550",
+    "v1-0556",
+    "v1-0746",
+    "v1-0328",
+    "v1-0325",
+    "v1-0731",
+    "v1-0724",
+    "v1-0710",
+    "v1-0353",
+    "v1-0448"
+   ],
+   "judged": {
+    "partly": 3,
+    "right": 53,
+    "wrong": 2
+   }
+  }
+ }
+}

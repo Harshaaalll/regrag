@@ -2,6 +2,11 @@
 
 ADR-style log. Newest first. The section "Original plan" below is the pre-ROADMAP plan (moved here from docs/PLAN.md on 2026-11-16, unchanged); where it conflicts with the ADRs above it, the ADRs win.
 
+## ADR-013 (2026-12-28) Written answers
+Harshal chose AI-written answers with a free-tier Gemini key, stored only as a secret on Vercel. `gemini-3.5-flash-lite`, then `gemini-3.1-flash-lite` when the first has no quota. The function takes passage ids, not text. It runs only on a tap, logs no questions, blocks obvious personal numbers, and does not serve the EU/EEA, UK or Switzerland, because Google's terms do not allow free keys there. Limits per visitor and per day live in one server copy's memory, so Google's free quota is the real cap. The check proves a quote is real, not that the sentence follows from it.
+
+The human check (`web/review.mjs`) is 100 questions, stratified by kind, judged blind. Until it is scored, nothing may be called human-verified.
+
 ## ADR-012 (2026-12-28) Name and double-check
 Public name: CiteClause (Harshal asked for a new name that helps with recruiters; picked by Claude, only a quick search for conflicts, no trademark check). The repository and Python package stay `regrag`. The browser re-ranker is `ms-marco-MiniLM-L-6-v2`, not the `bge-reranker-base` of ADR-004, because that one is too large for a phone. It re-reads 5 passages.
 

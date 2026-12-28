@@ -129,3 +129,6 @@ export function chooseCutoff(rows) {
   }
   return Math.round(best.cutoff * 100) / 100;
 }
+
+/** Query words worth highlighting: skip words found in so many passages that they carry little meaning. */
+export const keyWords = (index, query) => new Set(tokenize(query).filter((w) => wordWeight(index, w) > 1.5));
