@@ -6,7 +6,7 @@
 
 [![tests](https://github.com/Harshaaalll/regrag/actions/workflows/test.yml/badge.svg)](https://github.com/Harshaaalll/regrag/actions/workflows/test.yml)
 
-<img src="docs/images/ask.png" width="300" alt="A short written answer about credit card overlimit fees, with its quote and page"> <img src="docs/images/benchmark.png" width="300" alt="Benchmark: 1 of 189 trick questions got a written answer, 53 of 58 answers judged right">
+<img src="docs/images/demo.gif" width="800" alt="Demo: a credit card question gets a short answer with its quote and page, an ATM limit question is refused, then the benchmark shows 1 of 189 trick questions answered">
 
 Most "chat with a PDF" tools answer even when the document does not. In banking rules, a confident wrong answer is costly. CiteClause searches 14 Reserve Bank of India regulations (1,466 pages), shows the page behind every result, and refuses when the match is weak. An AI can then write a short answer, which is shown only if its quotes are really in the rules.
 
