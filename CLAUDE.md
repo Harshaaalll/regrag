@@ -3,7 +3,7 @@
 Local, evidence-gated RAG benchmark over RBI Master Directions. Portfolio project for Harshal Bhambhani (BITS Pilani 2026 grad, AI roles in India). Read `docs/PLAN.md` (decisions, milestones) and `README.md` (public status) before starting work.
 
 ## Hard rules
-- **Never run `git add`, `git commit`, `git push`, or `gh repo create`.** Give Harshal the exact commands and let him run them. Read-only git (`status`, `diff`, `log`) is fine.
+- **Git (changed by Harshal 2026-12-28):** Claude may run commands, including commits and pushes to a feature branch. Commit messages are short and simple, with no `Co-Authored-By` or other AI attribution. Ask before pushing to or merging into `main`, and before making anything live.
 - **Do not bypass RBI's bot protection.** rbi.org.in / rbidocs block scripted downloads (F5 challenge). Harshal saves PDFs by hand into `data/raw/`. Do not spoof browsers or automate around the block.
 - **Never invent results.** README results tables stay `-` until a number is actually measured. No made-up metrics, benchmarks or claims about STAIR/OKF; read the original sources first.
 - **Do not touch Claude's own chat history/config files** (`~/.claude/projects/...`).
@@ -22,6 +22,7 @@ Local, evidence-gated RAG benchmark over RBI Master Directions. Portfolio projec
 - Decided 2026-11-05 (replaces "Harshal runs heavy jobs himself"): the laptop was too slow/low on RAM, so heavy runs (index build, benchmark) move to a manual GitHub Actions workflow `.github/workflows/benchmark.yml` (setup in `docs/BENCHMARK_CI.md`; PDFs fetched from a private Hugging Face dataset; Harshal sets the tokens, never me). Written, never run. Local runs (`scripts/run_all.cmd`) remain possible with 3+ GB free.
 - Decided 2026-11-10: Harshal has a Gemini Pro account. Plan: (1) optional, flagged cloud judge for answer correctness (`src/regrag/evals/judge.py`, `scripts/judge_results.py`; key = `GEMINI_API_KEY` set by Harshal, never shown to me; only question + reference + answer are sent, no PDF text; written from memory of the google-genai SDK, NOT yet run), (2) later a Colab notebook as a backup for heavy runs. Check what his plan includes; Colab/A100 details came from a pasted social post and are unverified.
 - Decided 2026-11-11: Chroma stays the default vector store; Faiss (flat/HNSW) added as an optional drop-in behind `vectordb/base.py::VectorStore` (`make_store`, env `REGRAG_VECTORDB`), compared with `scripts/compare_vectorstores.py`. Pinecone not used (paid cloud, not local-first).
+- 2026-11-16: ROADMAP.md (repo root) is now the governing plan; decisions from Harshal recorded as ADR-001..008 in docs/DECISIONS.md (layout restructure, git stays with Harshal, quote-anchored + RBI-FAQ gold instead of human/Claude labels, corpus 14 + ROADMAP docs, ROADMAP 7 designs + bge-m3 row, hosted demo in scope, approved deps, README numbers only from reports/). Where older lines in this file conflict, ROADMAP + DECISIONS win. Old docs/PLAN.md moved to docs/DECISIONS.md; new docs/PLAN.md + docs/ARCHITECTURE.md await approval before any source change.
 
 ## Code conventions
 - Source in `src/regrag/` (layout in README). Every RAG variant implements `pipelines/base.py::Pipeline` so the benchmark can swap them. Shared types in `types.py`; settings read from `config.yaml` via `config.py`.
@@ -29,6 +30,9 @@ Local, evidence-gated RAG benchmark over RBI Master Directions. Portfolio projec
 - Python 3.12; project venv at `.venv` (heavy deps installed); `uv` and Ollama installed (`qwen3:4b` target, `qwen3:1.7b` for low-RAM dev via `REGRAG_LLM_MODEL`).
 
 ## Working style with Harshal
+- He follows along on his phone (T3 app): keep every reply short and simple, show the UI (screenshot) after each iteration, and end with the best next steps as multiple-choice questions.
+- Use the role agents in `.claude/agents/` to debate a plan before building (CEO, product manager, architect) and to check it after (QA, designer). Add a plain-words entry to `CHANGELOG.md` per piece of work.
+- RegRAG is its own project and repo; keep it separate from the voice agent audit project.
 - Explain in short, very simple language.
 - Ask questions and confirmations as multiple-choice with a custom-answer option (AskUserQuestion).
 - Mark anything unverified as unverified (e.g. subagent web summaries).

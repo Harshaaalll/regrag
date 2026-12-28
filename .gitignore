@@ -14,3 +14,15 @@ logs/*
 
 # local reference copy of a third-party repo (nested git repo, Apache-2.0); not part of RegRAG
 harness^2/
+
+# built by scripts/build_web_data.py; holds the full RBI text, so it is not committed
+web/data/*
+!web/data/report.json
+
+# local design-tool state
+.hallmark/
+
+# Vercel project link
+.vercel/
+.env*.local
+web/.env*

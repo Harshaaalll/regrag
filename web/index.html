@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RegRAG: ask an RBI rule, get the page or a refusal</title>
+<meta name="description" content="Search 14 RBI Master Directions in your browser. Every result names its page, and weak matches are refused.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Cpath d='M9 8h14M9 14h14M9 20h8' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="container top-row">
+    <a class="logo" href="./" aria-label="RegRAG home">RegRAG</a>
+    <nav aria-label="Main">
+      <a href="#benchmark">Benchmark</a>
+      <a href="https://github.com/Harshaaalll/regrag">Code</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="ask" aria-labelledby="title">
+    <h1 id="title">Ask an RBI rule. Get the page, or a refusal.</h1>
+    <p class="lead">Searches 14 bank regulations and says no when the match is weak.</p>
+    <form id="form" role="search">
+      <label class="visually-hidden" for="q">Your question</label>
+      <input id="q" name="q" type="search" autocomplete="off" maxlength="300" enterkeyhint="search" placeholder="Ask in a full sentence">
+      <button class="btn btn--primary" type="submit">Search</button>
+    </form>
+    <div class="tries">
+      <p id="try-in">In the rules</p>
+      <div class="chips" role="group" aria-labelledby="try-in" data-chips="in"></div>
+      <p id="try-out">Not in the rules</p>
+      <div class="chips" role="group" aria-labelledby="try-out" data-chips="out"></div>
+    </div>
+    <noscript><p class="notice">The search runs in your browser, so it needs JavaScript.</p></noscript>
+  </section>
+
+  <section class="answer" aria-label="Result">
+    <div id="loading" class="skeleton" role="status"><span class="visually-hidden">Loading the regulations</span><i></i><i></i><i></i></div>
+    <div id="failed" class="notice" role="alert" hidden></div>
+    <div id="result" hidden>
+      <div class="verdict" aria-live="polite">
+        <h2 id="verdict"></h2>
+        <p id="reason"></p>
+      </div>
+      <div id="passages"></div>
+    </div>
+  </section>
+
+  <section id="benchmark" class="gate" aria-labelledby="gate-title" hidden>
+    <h2 id="gate-title">Where should it say no?</h2>
+    <p>Each mark is a test question, placed by how strongly it matched. Move the cut-off: everything to its left is refused.</p>
+    <div class="plot" id="plot">
+      <p class="plot-label"><span class="key key--in"></span>Answer is in the rules</p>
+      <div class="row" id="row-in"></div>
+      <p class="plot-label"><span class="key key--out"></span>Answer is not in the rules</p>
+      <div class="row" id="row-out"></div>
+      <div class="cut" id="cut" aria-hidden="true"></div>
+      <div class="you" id="you" aria-hidden="true"><span>Your question</span></div>
+    </div>
+    <label class="visually-hidden" for="cutoff">Refusal cut-off</label>
+    <input id="cutoff" type="range" step="0.05">
+    <div class="scale" aria-hidden="true"><span>Weak match</span><span>Strong match</span></div>
+    <dl class="counts" aria-live="polite">
+      <div><dt>Good questions wrongly refused</dt><dd id="wrong-refusals"></dd></div>
+      <div><dt>Trick questions let through</dt><dd id="let-through"></dd></div>
+    </dl>
+    <p id="gate-note" class="small"></p>
+    <button class="btn" type="button" id="reset" disabled>Reset cut-off</button>
+  </section>
+
+  <section class="tested" id="tested" aria-labelledby="tested-title" hidden>
+    <h2 id="tested-title">Every question we tested</h2>
+    <p id="retrieval"></p>
+    <div class="filters" role="group" aria-label="Filter questions" id="filters"></div>
+    <ul class="ruled" id="questions"></ul>
+    <button class="btn" type="button" id="more"></button>
+  </section>
+
+  <section class="docs" id="docs" aria-labelledby="docs-title" hidden>
+    <h2 id="docs-title">The regulations it searches</h2>
+    <ul class="ruled" id="doc-list"></ul>
+  </section>
+
+  <section class="status" aria-labelledby="status-title">
+    <h2 id="status-title">What works today</h2>
+    <dl>
+      <div><dt>Working here</dt><dd>Keyword search in your browser, page links, refusal by match strength.</dd></div>
+      <div><dt>In the code, not on this page</dt><dd>Meaning-based search and reranking (small early check only). AI answers and a gate that checks each claim against its source (no scores yet).</dd></div>
+      <div><dt>Known weak spot</dt><dd>A strong match shows shared words. It does not prove the passage answers you, and short questions are often refused.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Not legal, compliance or financial advice. Not affiliated with the Reserve Bank of India. Check the current text on <a href="https://www.rbi.org.in">rbi.org.in</a>.</p>
+    <p>Built by <a href="https://harshaaalll.github.io/">Harshal Bhambhani</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
