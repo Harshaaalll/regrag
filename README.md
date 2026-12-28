@@ -11,28 +11,33 @@ It is also a benchmark: which RAG design answers Indian banking-regulation quest
 
 > **Status: early development (updated 2026-11-04).** Classic and hybrid pipelines are written and have only been smoke-tested on a few questions. A first **retrieval-only** check exists (see below). **No end-to-end benchmark has been run yet**, so the pipeline results tables stay empty on purpose; they will be filled only with measured numbers.
 
-## Web app (first version)
+## Web app
 
 **Live: [regrag-rbi.vercel.app](https://regrag-rbi.vercel.app)**
 
-`web/` is a small page that searches 14 RBI Master Directions inside the browser: no server, no AI model, no build step. It shows the best passages with their page and a link to RBI's PDF, or refuses when the match is weak. You can move the refusal cut-off and see what it would get wrong.
+Four pages: ask a question, see the benchmark, browse the regulations, read how it works. The search runs inside the browser, with no server. It shows the best passages with their page and a link to RBI's PDF, or refuses when the match is weak. An optional switch adds search by meaning with a small model (about 40 MB, downloaded once).
 
 ```
-python scripts/build_web_data.py    # needs the PDFs in data/raw; writes web/data/ (not committed)
-node web/eval.mjs                   # scores the questions, writes reports/
-node --test web/tests/*.mjs
-python -m http.server 4173 --directory web
+python scripts/build_web_data.py    # needs the PDFs in data/raw; writes web/data/corpus.json (not committed)
+cd web && npm install
+npm run embed                       # passages to vectors, a few minutes on a CPU
+npm run eval                        # scores 1,212 questions, writes reports/
+npm test
+python -m http.server 4173
 ```
 
-This is a keyword (BM25) baseline, not the evidence gate described below. The page and the benchmark import the same `web/search.js`. Results, from [`reports/2026-12-27-bm25-web.json`](reports/2026-12-27-bm25-web.json):
+Results on the 809 held-back questions of [`questions-v1`](evals/data/questions-v1.jsonl), from [`reports/2026-12-28-web-search.json`](reports/2026-12-28-web-search.json). The page and the benchmark import the same `web/search.js`.
 
-| Check | Result |
-|---|---|
-| Right page in the top 5, all 47 answerable questions | 42 |
-| Good questions wrongly refused, held-back half | 7 of 24 |
-| Unanswerable questions let through, held-back half | 0 of 5 |
+| Check | Keyword | Keyword + meaning |
+|---|---|---|
+| Right passage shown, and not refused (higher is better) | 307 of 620 | 404 of 620 |
+| Right passage in the top 5, before any refusal (higher is better) | 482 of 620 | 513 of 620 |
+| Good questions wrongly refused (lower is better) | 269 of 620 | 148 of 620 |
+| Trick questions let through (lower is better) | 44 of 189 | 43 of 189 |
 
-Only 5 unanswerable questions are in the held-back half, so treat that as an early signal. All 57 questions together cover 5 of the 14 documents. The questions were written and checked by an LLM, not a human.
+The catch: on trick topics the rules never mention, search by meaning is fooled more often (11 of 92, against 5 of 92).
+
+How far to trust it: AI agents wrote the questions from the passages, and no human has verified them. Code confirmed each answer's quote is in its passage. A second AI check removed 31 trick questions that had, or might have, an answer. The cut-off and meaning weight were chosen on the other third of the questions. This refusal is a match-strength cut-off, not the evidence gate described below.
 
 ## Why this project
 

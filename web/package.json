@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "embed": "node embed.mjs",
+    "eval": "node eval.mjs",
+    "test": "node --test tests/*.mjs"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  }
+}

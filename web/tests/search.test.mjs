@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildIndex, chooseCutoff, gateStats, search, strength, tokenize } from "../search.js";
+import { buildIndex, chooseCutoff, findCombined, gateStats, search, separation, strength, tokenize } from "../search.js";
+import { SIZE, similarities, toInt8 } from "../model.mjs";
 
 const chunks = ["a small account has a balance limit", "credit card billing", "small print on a card"].map((text) => ({ text }));
 
@@ -39,4 +40,28 @@ test("cut-off separates the groups at the middle of the widest gap", () => {
   assert.equal(chooseCutoff(rows), 4);
   assert.deepEqual(gateStats(rows, 4), { answerable: 2, answered: 2, unanswerable: 2, refused: 2 });
   assert.deepEqual(gateStats(rows, 6.5), { answerable: 2, answered: 1, unanswerable: 2, refused: 2 });
+});
+
+const axis = (d) => Float32Array.from({ length: SIZE }, (_, i) => (i === d ? 1 : 0));
+
+test("similarity of int8 vectors is the cosine", () => {
+  const vectors = new Int8Array(SIZE * 2);
+  vectors.set(toInt8(axis(0)), 0);
+  vectors.set(toInt8(axis(1)), SIZE);
+  assert.deepEqual([...similarities(vectors, axis(1))], [0, 1]);
+});
+
+test("combined search finds a passage that shares no word, and adds the meaning score", () => {
+  const index = buildIndex(chunks);
+  const vectors = new Int8Array(SIZE * 3);
+  chunks.forEach((_, i) => vectors.set(toInt8(axis(i)), i * SIZE));
+  const found = findCombined(index, vectors, "overdraft", axis(1), 10, 1);
+  assert.equal(found.hits[0].chunk, chunks[1]);
+  assert.equal(found.score, 10);
+});
+
+test("separation is 1 when groups do not overlap and 0.5 when equal", () => {
+  const row = (answerable, score) => ({ answerable, score });
+  assert.equal(separation([row(true, 2), row(false, 1)]), 1);
+  assert.equal(separation([row(true, 1), row(false, 1)]), 0.5);
 });

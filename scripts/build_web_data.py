@@ -1,6 +1,6 @@
-"""Build the data files the web app reads: web/data/corpus.json and web/data/questions.json.
+"""Build the text the web app searches: web/data/corpus.json.
 
-Uses the same loader, chunker and train/test split as the Python benchmark. No model is loaded.
+Uses the same loader and chunker as the Python benchmark. No model is loaded.
 Run: python scripts/build_web_data.py
 """
 from __future__ import annotations
@@ -10,12 +10,9 @@ import json
 import re
 from pathlib import Path
 
-import yaml
-
 from regrag.chunking.heading_aware import chunk_pages
 from regrag.config import ROOT, load_config
 from regrag.evals.retrieval_recall import page_spans
-from regrag.evals.split import split_items
 from regrag.ingestion.loader import load_pdf
 
 OUT = ROOT / "web" / "data"
@@ -58,23 +55,12 @@ def build_corpus(cfg: dict) -> dict:
     return {"version": version, "docs": docs, "chunks": chunks}
 
 
-def build_questions(folder: Path) -> list[dict]:
-    items = []
-    for name in ("seed_kyc.yaml", "seed_other_docs.yaml"):
-        data = yaml.safe_load((folder / name).read_text(encoding="utf-8"))
-        items += [{"id": i["id"], "doc": i.get("doc", data["doc"]), "tag": i["tag"], "pages": i["pages"],
-                   "q": i["q"], "a": i["a"]} for i in data["items"]]
-    train = {i["id"] for i in split_items(items)[0]}
-    return [{**i, "split": "train" if i["id"] in train else "test"} for i in items]
-
-
 def main() -> None:
     cfg = load_config()
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, data in (("corpus", build_corpus(cfg)), ("questions", build_questions(ROOT / cfg["paths"]["golden"]))):
-        path = OUT / f"{name}.json"
-        path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-        print(f"{path.relative_to(ROOT)}: {path.stat().st_size / 1e6:.2f} MB")
+    path = OUT / "corpus.json"
+    path.write_text(json.dumps(build_corpus(cfg), ensure_ascii=False), encoding="utf-8")
+    print(f"{path.relative_to(ROOT)}: {path.stat().st_size / 1e6:.2f} MB")
 
 
 if __name__ == "__main__":
