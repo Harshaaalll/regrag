@@ -2,6 +2,7 @@
  * nav: top bar · signature: the refusal line, 809 scored questions as bars by match strength with a movable cut-off · states: loading, error, found, refused, empty · ink: paper
  * axes: light/grotesk-sans/chromatic-teal · posture: restrained · contrast: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, kept plain because the plot is the one visual */
+/* main fills the screen so the footer does not jump when data arrives */
 /* waive 22 · ink and greys at zero chroma · a notice board is printed in plain black */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -21,7 +22,7 @@ a:hover { text-decoration-color: var(--color-accent); }
 .top nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
 .logo { font-weight: 700; font-size: var(--text-lg); letter-spacing: -0.03em; }
 
-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); padding-block: var(--space-xl) var(--space-2xl); }
+main { min-height: 100vh; align-content: start; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); padding-block: var(--space-xl) var(--space-2xl); }
 .ask { display: grid; gap: var(--space-md); }
 form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xs); }
 form input { width: 100%; min-height: 48px; padding: 0 var(--space-md); border: 1px solid var(--color-muted); border-radius: var(--radius-control); background: var(--color-paper); color: var(--color-ink); }

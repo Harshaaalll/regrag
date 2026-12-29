@@ -140,11 +140,13 @@ function setMethod(value) {
 }
 
 try {
-  [report, results] = await Promise.all([load("data/report.json"), load("data/results.json")]);
+  let written;
+  // Loaded together, so nothing is pushed down later.
+  [report, results, written] = await Promise.all([load("data/report.json"), load("data/results.json"), load("data/answers.json").catch(console.error)]);
   $("title").textContent = `Tested on ${report.counts.questions.toLocaleString("en-IN")} questions`;
   renderCompare();
   setMethod(method);
-  load("data/answers.json").then(renderWritten, console.error);
+  if (written) renderWritten(written);
   $("cutoff").oninput = (e) => {
     cutoff = Number(e.target.value);
     renderGate();

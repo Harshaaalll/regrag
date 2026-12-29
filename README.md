@@ -88,6 +88,7 @@ npm run check                       # double-checks every question, about 15 min
 npm run eval                        # scores the questions, writes reports/
 npm run answers                     # optional: written answers, needs GEMINI_API_KEY
 npm test
+npm run smoke                       # checks the live site
 npm start                           # http://127.0.0.1:4173
 ```
 

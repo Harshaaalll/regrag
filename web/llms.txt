@@ -1,0 +1,16 @@
+# CiteClause
+
+> Ask a question about 14 Reserve Bank of India (RBI) Master Directions for commercial banks. CiteClause shows the exact page, or says "not found" when the match is weak. It is a portfolio project by Harshal Bhambhani, not affiliated with RBI, and not legal advice.
+
+Search runs in the browser: BM25 keywords, with optional search by meaning and re-ranking. On request, Gemini writes a short answer that must quote the rules, and code checks each quote.
+
+## Pages
+
+- [Ask](https://citeclause.vercel.app/): search the rules
+- [Benchmark](https://citeclause.vercel.app/benchmark): scores on 1,212 AI-written questions, including trick questions; not checked by a person
+- [Regulations](https://citeclause.vercel.app/regulations): the 14 documents, their dates and links to RBI
+- [How it works](https://citeclause.vercel.app/how): each step, and what is still weak
+
+## Code
+
+- [GitHub repository](https://github.com/Harshaaalll/regrag)
