@@ -2,6 +2,16 @@
 
 Newest first. One short entry per piece of work, in plain words.
 
+## 2026-12-29: ready for real visitors
+
+- Questions now sit after `#` in the web address, which browsers never send. Before, the host could see a question when its link was opened or refreshed. Old links still work.
+- New daily check of the live site (`npm run smoke`, `.github/workflows/site-check.yml`). GitHub emails if a page, the search or the written answers break.
+- 7 automatic tests for the answer server, with a fake Gemini: bad requests, limits, no quota, and Gemini being down.
+- When Gemini fails twice in a row, it is left alone for a minute, so visitors do not wait for nothing.
+- Pages no longer jump while loading. On a 360 px phone the Benchmark page went from 0.64 to 0.01 and Regulations from 0.20 to 0.00 (0.1 or less is good).
+- Added robots.txt, a sitemap, `llms.txt` and page details for search engines.
+- GitHub now warns about risky dependencies, and nothing merges into `main` with failing tests.
+
 ## 2026-12-28: demo for recruiters
 
 - The README now opens with a 19-second demo recorded on the live site: an answer with proof, a refusal, then the scores.

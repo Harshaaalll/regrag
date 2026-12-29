@@ -1,12 +1,8 @@
 import { SIZE, loadChecker, loadModel } from "./model.mjs";
 import { buildIndex, findByKeyword, findCombined, keyWords, recheck, tokenize, wordWeight } from "./search.js";
 import { looksPersonal } from "./answer.mjs";
-import { $, dated, el, fail, highlighted, load, startsLater } from "./ui.js";
+import { $, askLink, dated, el, fail, highlighted, load, startsLater } from "./ui.js";
 
-const EXAMPLES = {
-  in: ["Can a bank charge overlimit fees on my credit card without my consent?", "What is a green deposit?"],
-  out: ["What is the daily ATM cash withdrawal limit for a debit card?", "Who won the cricket world cup?"],
-};
 const SHOWN = 5; // passages per result, the same depth the benchmark scores
 const TRANSFORMERS = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2";
 const REMEMBER = "regrag-meaning";
@@ -100,7 +96,7 @@ const NO_ANSWER = {
 };
 const PROBLEM = {
   quota: "The free AI allowance is used up for now. The passages below still work.",
-  too_fast: "That is a lot of questions in a minute. Wait a moment, then try again.",
+  too_fast: "That is a lot of questions in a short time. Try again later, or read the passages below.",
   region: "Written answers are not available in your country. The passages below still work.",
   personal: "Your question seems to hold a personal number or email. Take it out, then try again.",
   old_page: "This page is out of date. Refresh it, then try again.",
@@ -149,7 +145,8 @@ function offerAnswer(query, hits, found) {
           headers: { "content-type": "application/json" },
           body: JSON.stringify({ question: query, passages: ids, version }),
         });
-        const answer = await response.json();
+        // The firewall's own refusal is not JSON.
+        const answer = await response.json().catch(() => ({ error: [403, 429].includes(response.status) ? "too_fast" : "failed" }));
         if (response.ok) saved[query] = { ...answer, passages: ids };
         else problem = answer.error;
       } catch (error) {
@@ -170,7 +167,7 @@ async function ask(query, { push = true } = {}) {
   const mine = ++turn;
   $("q").value = query;
   document.querySelectorAll("[data-q]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.q === query)));
-  if (push) history.pushState(null, "", `?q=${encodeURIComponent(query)}`);
+  if (push) history.pushState(null, "", askLink(query));
   if (!smart) return render(query, findByKeyword(index, query, SHOWN), "keyword");
   $("written").hidden = true;
   $("verdict").textContent = "Checking the passages";
@@ -232,17 +229,12 @@ async function setSmart(on) {
   await ask($("q").value, { push: false });
 }
 
-for (const [group, questions] of Object.entries(EXAMPLES)) {
-  for (const q of questions) {
-    const chip = el("button", "chip", q);
-    chip.type = "button";
-    chip.dataset.q = q;
-    chip.setAttribute("aria-pressed", "false");
-    chip.onclick = () => index && ask(q);
-    document.querySelector(`[data-chips="${group}"]`).append(chip);
-  }
-}
-const fromUrl = () => new URLSearchParams(location.search).get("q") || EXAMPLES.in[0];
+const examples = [...document.querySelectorAll("[data-q]")];
+for (const chip of examples) chip.onclick = () => index && ask(chip.dataset.q);
+const fromUrl = () => new URLSearchParams(location.hash.slice(1)).get("q") || examples[0].dataset.q;
+// Links shared before the change used ?q=. Move the question behind # so a refresh does not send it again.
+const old = new URLSearchParams(location.search).get("q");
+if (old) history.replaceState(null, "", askLink(old));
 $("form").onsubmit = (e) => {
   e.preventDefault();
   if (index) ask($("q").value);

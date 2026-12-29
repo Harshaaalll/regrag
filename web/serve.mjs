@@ -7,8 +7,8 @@ import { fileURLToPath } from "node:url";
 import { POST } from "./api/answer.mjs";
 
 const ROOT = fileURLToPath(new URL(".", import.meta.url));
-const PUBLIC = new Set([".html", ".js", ".mjs", ".css", ".json", ".bin", ".svg", ".png"]);
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png" };
+const PUBLIC = new Set([".html", ".js", ".mjs", ".css", ".json", ".bin", ".svg", ".png", ".txt", ".xml"]);
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".txt": "text/plain", ".xml": "application/xml" };
 const headers = Object.fromEntries(JSON.parse(await readFile(new URL("vercel.json", import.meta.url))).headers[0].headers.map((h) => [h.key, h.value]));
 
 createServer(async (req, res) => {

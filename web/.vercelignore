@@ -12,3 +12,4 @@ data/checks.json
 answers.mjs
 serve.mjs
 review.mjs
+smoke.mjs

@@ -35,7 +35,8 @@ export function dated(doc) {
   if (later) return `not in force until ${later}`;
   return doc.updated ? `updated ${doc.updated}` : "no update date in its title";
 }
-export const askLink = (question) => `./?q=${encodeURIComponent(question)}`;
+/** The question goes after #, which browsers never send to a server. */
+export const askLink = (question) => `./#q=${encodeURIComponent(question)}`;
 
 /** Puts text in a node with the given lowercase words marked. */
 export function highlighted(node, text, words) {

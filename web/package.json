@@ -7,6 +7,7 @@
     "eval": "node eval.mjs",
     "answers": "node answers.mjs",
     "start": "node serve.mjs",
+    "smoke": "node smoke.mjs",
     "test": "node --test tests/*.mjs"
   },
   "devDependencies": {

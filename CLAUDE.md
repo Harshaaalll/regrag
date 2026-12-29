@@ -4,6 +4,7 @@ Local, evidence-gated RAG benchmark over RBI Master Directions. Portfolio projec
 
 ## Hard rules
 - **Git (changed by Harshal 2026-12-28):** Claude may run commands, including commits and pushes to a feature branch. Commit messages are short and simple, with no `Co-Authored-By` or other AI attribution. Merge own pull requests once all checks pass, without asking (Harshal, 2026-12-28); never push straight to `main`. The live app may be updated after each tested iteration.
+- **Commit limit (Harshal, 2026-12-29):** at most 15 commits a day in total across all projects, India time. Run `bash ~/.claude/commits-today.sh` before each commit; if it says HOLD, keep the work and show a local live demo. Never change commit dates.
 - **Do not bypass RBI's bot protection.** rbi.org.in / rbidocs block scripted downloads (F5 challenge). Harshal saves PDFs by hand into `data/raw/`. Do not spoof browsers or automate around the block.
 - **Never invent results.** README results tables stay `-` until a number is actually measured. No made-up metrics, benchmarks or claims about STAIR/OKF; read the original sources first.
 - **Do not touch Claude's own chat history/config files** (`~/.claude/projects/...`).

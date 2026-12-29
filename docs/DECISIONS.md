@@ -3,7 +3,7 @@
 ADR-style log. Newest first. The section "Original plan" below is the pre-ROADMAP plan (moved here from docs/PLAN.md on 2026-11-16, unchanged); where it conflicts with the ADRs above it, the ADRs win.
 
 ## ADR-013 (2026-12-28) Written answers
-Harshal chose AI-written answers with a free-tier Gemini key, stored only as a secret on Vercel. `gemini-3.5-flash-lite`, then `gemini-3.1-flash-lite` when the first has no quota. The function takes passage ids, not text. It runs only on a tap, logs no questions, blocks obvious personal numbers, and does not serve the EU/EEA, UK or Switzerland, because Google's terms do not allow free keys there. Limits per visitor and per day live in one server copy's memory, so Google's free quota is the real cap. The check proves a quote is real, not that the sentence follows from it.
+Harshal chose AI-written answers with a free-tier Gemini key, stored only as a secret on Vercel. `gemini-3.5-flash-lite`, then `gemini-3.1-flash-lite` when the first has no quota. The function takes passage ids, not text. It runs only on a tap, logs no questions (until 2026-12-29 a question was also in the page address, which the host could see; it now sits after `#`), blocks obvious personal numbers, and does not serve the EU/EEA, UK or Switzerland, because Google's terms do not allow free keys there. Limits per visitor and per day live in one server copy's memory, so Google's free quota is the real cap. The check proves a quote is real, not that the sentence follows from it.
 
 The human check (`web/review.mjs`) is 100 questions, stratified by kind, judged blind. Until it is scored, nothing may be called human-verified.
 

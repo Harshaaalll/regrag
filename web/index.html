@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CiteClause: ask an RBI rule, get the page or a refusal</title>
 <meta name="description" content="Search 14 RBI Master Directions in your browser. Every result names its page, and weak matches are refused.">
+<link rel="canonical" href="https://citeclause.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CiteClause">
 <meta property="og:url" content="https://citeclause.vercel.app/">
@@ -19,6 +20,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="app.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"CiteClause","url":"https://citeclause.vercel.app/","description":"Ask a question about 14 Reserve Bank of India Master Directions for commercial banks. Get the exact page, or a refusal when the rules do not cover it.","applicationCategory":"ReferenceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"author":{"@type":"Person","name":"Harshal Bhambhani","url":"https://harshaaalll.github.io/"}}
+</script>
 <script type="module" src="ask.js"></script>
 </head>
 <body>
@@ -49,9 +53,15 @@
     </div>
     <div class="tries">
       <p id="try-in">In the rules</p>
-      <div class="chips" role="group" aria-labelledby="try-in" data-chips="in"></div>
+      <div class="chips" role="group" aria-labelledby="try-in">
+        <button class="chip" type="button" data-q="Can a bank charge overlimit fees on my credit card without my consent?" aria-pressed="false">Can a bank charge overlimit fees on my credit card without my consent?</button>
+        <button class="chip" type="button" data-q="What is a green deposit?" aria-pressed="false">What is a green deposit?</button>
+      </div>
       <p id="try-out">Not in the rules</p>
-      <div class="chips" role="group" aria-labelledby="try-out" data-chips="out"></div>
+      <div class="chips" role="group" aria-labelledby="try-out">
+        <button class="chip" type="button" data-q="What is the daily ATM cash withdrawal limit for a debit card?" aria-pressed="false">What is the daily ATM cash withdrawal limit for a debit card?</button>
+        <button class="chip" type="button" data-q="Who won the cricket world cup?" aria-pressed="false">Who won the cricket world cup?</button>
+      </div>
     </div>
     <noscript><p class="notice">This page needs JavaScript.</p></noscript>
   </section>
